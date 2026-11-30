@@ -173,14 +173,7 @@ When I’m winding down, I like reading manga or watching anime—my favorite is
 
 <div align="center">
 
-<picture><img width="49%" src="./assets/live-signal/weekly-commits.svg?v=2026-11-30" alt="Jon's commits over the last seven days" /></picture>
-<picture><img width="49%" src="./assets/live-signal/weekly-focus.svg?v=2026-11-30" alt="Jon's project focus over the last seven days" /></picture>
-
-<picture><img width="98%" src="https://streak-stats.demolab.com?user=jonxsong&theme=transparent&hide_border=true&ring=4F7CFF&fire=2DD4BF&currStreakLabel=91A0B8&sideLabels=91A0B8&dates=6E7D96" alt="Jon's daily GitHub contribution streak" /></picture>
-
-<br />
-
-<picture><img src="https://komarev.com/ghpvc/?username=jonxsong&style=flat-square&color=315CFF&label=PROFILE+VIEWS" alt="Profile views" /></picture>
+<picture><img width="600" src="./assets/live-signal/contribution-stats.svg" alt="Jon's year-to-date GitHub contributions, current streak, and longest streak" /></picture>
 
 </div>
 
