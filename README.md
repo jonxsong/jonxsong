@@ -43,7 +43,7 @@ When I’m winding down, I like reading manga or watching anime—my favorite is
 <picture><img src="https://img.shields.io/badge/MCP-0B1220?style=flat-square&logo=modelcontextprotocol&logoColor=4F7CFF" alt="MCP" /></picture>
 <picture><img src="https://img.shields.io/badge/vLLM-0B1220?style=flat-square&logo=python&logoColor=FFFFFF" alt="vLLM" /></picture>
 <picture><img src="https://img.shields.io/badge/Cortex_AI-0B1220?style=flat-square&logo=snowflake&logoColor=4F7CFF" alt="Snowflake Cortex AI" /></picture>
-<picture><img src="./assets/badges/azure-ai-search.svg" alt="Azure AI Search" /></picture>
+<picture><img src="./assets/badges/azure-ai-search.svg" alt="Azure AI" /></picture>
 
 <sub>FRONTEND / APPS</sub><br />
 <picture><img src="https://img.shields.io/badge/React-0B1220?style=flat-square&logo=react&logoColor=2DD4BF" alt="React" /></picture>
