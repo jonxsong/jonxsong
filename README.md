@@ -11,7 +11,6 @@
 
 
 <!-- <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2800&pause=800&color=7D91B6&center=true&vCenter=true&repeat=true&width=760&height=28&lines=GenAI+Engineer+%C3%97+Full-Stack+Builder;Agentic+systems+%C3%97+enterprise+knowledge+%C3%97+product;Turning+my+ideas+into+working+software" alt="Animated introduction" /> -->
-<div align="center">
 <a href="https://github.com/openapi/contributors"><img src="./assets/badges/contributor-openapi.svg" height="28" alt="Openapi® Contributor" /></a>
 <a href="https://github.com/modelcontextprotocol/rust-sdk/pulls?q=is%3Apr+is%3Amerged+author%3Ajonxsong"><img src="./assets/badges/contributor-mcp-rust-sdk.svg" height="28" alt="MCP Rust SDK Contributor" /></a>
 <a href="https://github.com/meta/astryx/pulls?q=is%3Apr+is%3Amerged+author%3Ajonxsong"><img src="./assets/badges/contributor-meta-astryx.svg" height="28" alt="Meta Astryx Contributor" /></a>
@@ -189,6 +188,8 @@ When I’m winding down, I like reading manga or watching anime—my favorite is
 <a href="https://github.com/modelcontextprotocol/rust-sdk/pulls?q=is%3Apr+is%3Amerged+author%3Ajonxsong"><img src="./assets/badges/contributor-mcp-rust-sdk.svg" height="28" alt="MCP Rust SDK Contributor" /></a>
 <a href="https://github.com/meta/astryx/pulls?q=is%3Apr+is%3Amerged+author%3Ajonxsong"><img src="./assets/badges/contributor-meta-astryx.svg" height="28" alt="Meta Astryx Contributor" /></a>
 <a href="https://github.com/desplega-ai/agent-swarm/pulls?q=is%3Apr+is%3Amerged+author%3Ajonxsong"><img src="./assets/badges/contributor-agent-swarm.svg" height="28" alt="Agent Swarm Contributor" /></a> -->
+
+<div align="center">
 
 **[Explore the portfolio ↗](https://jon-zhang-portfolio-2026.perkyaisle4.chatgpt.site/)** &nbsp;·&nbsp; **[Connect on LinkedIn ↗](https://www.linkedin.com/in/jonxsong/)**
 
