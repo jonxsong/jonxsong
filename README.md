@@ -9,7 +9,6 @@
 <a href="https://github.com/jonxsong?tab=repositories"><img src="https://img.shields.io/badge/PROJECTS-0B1220?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="Projects" /></a>
 <a href="https://www.overleaf.com/project/6af3be5dcb8d4f7336950eb2/share#bde3fd1173b1b1ea75c85a1736f15deed095f0cfd7c466db"><img src="./assets/badges/resume.svg" height="28" alt="Résumé" /></a>
 
-<br /><br />
 
 <!-- <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2800&pause=800&color=7D91B6&center=true&vCenter=true&repeat=true&width=760&height=28&lines=GenAI+Engineer+%C3%97+Full-Stack+Builder;Agentic+systems+%C3%97+enterprise+knowledge+%C3%97+product;Turning+my+ideas+into+working+software" alt="Animated introduction" /> -->
 <div align="center">
