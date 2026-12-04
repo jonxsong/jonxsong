@@ -182,6 +182,7 @@ When I’m winding down, I like reading manga or watching anime—my favorite is
 ---
 
 <div align="center">
+[![Openapi® Contributor](https://img.shields.io/badge/Openapi%C2%AE-Contributor-753f8b)](https://github.com/openapi/contributors)
 
 **[Explore the portfolio ↗](https://jon-zhang-portfolio-2026.perkyaisle4.chatgpt.site/)** &nbsp;·&nbsp; **[Connect on LinkedIn ↗](https://www.linkedin.com/in/jonxsong/)**
 
