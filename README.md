@@ -183,6 +183,9 @@ When I’m winding down, I like reading manga or watching anime—my favorite is
 
 <div align="center">
 <a href="https://github.com/openapi/contributors"><img src="https://img.shields.io/badge/Openapi%C2%AE-Contributor-753f8b" height="28" alt="Openapi® Contributor" /></a>
+<a href="https://github.com/modelcontextprotocol/rust-sdk/pulls?q=is%3Apr+is%3Amerged+author%3Ajonxsong"><img src="./assets/badges/contributor-mcp-rust-sdk.svg" height="28" alt="MCP Rust SDK Contributor" /></a>
+<a href="https://github.com/meta/astryx/pulls?q=is%3Apr+is%3Amerged+author%3Ajonxsong"><img src="./assets/badges/contributor-meta-astryx.svg" height="28" alt="Meta Astryx Contributor" /></a>
+<a href="https://github.com/desplega-ai/agent-swarm/pulls?q=is%3Apr+is%3Amerged+author%3Ajonxsong"><img src="./assets/badges/contributor-agent-swarm.svg" height="28" alt="Agent Swarm Contributor" /></a>
 
 **[Explore the portfolio ↗](https://jon-zhang-portfolio-2026.perkyaisle4.chatgpt.site/)** &nbsp;·&nbsp; **[Connect on LinkedIn ↗](https://www.linkedin.com/in/jonxsong/)**
 
