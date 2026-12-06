@@ -12,7 +12,7 @@
 
 <!-- <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2800&pause=800&color=7D91B6&center=true&vCenter=true&repeat=true&width=760&height=28&lines=GenAI+Engineer+%C3%97+Full-Stack+Builder;Agentic+systems+%C3%97+enterprise+knowledge+%C3%97+product;Turning+my+ideas+into+working+software" alt="Animated introduction" /> -->
 <p>
-<a href="https://github.com/openai/openai-agents-python/pull/6471"><img src="./assets/badges/contributor-openai-agents.svg" height="28" alt="OpenAI Agents SDK Contributor" /></a>
+<a href="https://github.com/openai/openai-agents-python/pull/6479/"><img src="./assets/badges/contributor-openai-agents.svg" height="28" alt="OpenAI Agents SDK Contributor" /></a>
 <a href="https://github.com/meta/astryx/pulls?q=is%3Apr+is%3Amerged+author%3Ajonxsong"><img src="./assets/badges/contributor-meta-astryx.svg" height="28" alt="Meta Astryx Contributor" /></a>
 <a href="https://github.com/modelcontextprotocol/rust-sdk/pulls?q=is%3Apr+is%3Amerged+author%3Ajonxsong"><img src="./assets/badges/contributor-mcp-rust-sdk.svg" height="28" alt="MCP Rust SDK Contributor" /></a>
 <a href="https://github.com/rustdesk/rustdesk/pulls?q=is%3Apr+is%3Amerged+author%3Ajonxsong"><img src="./assets/badges/contributor-rustdesk.svg" height="28" alt="RustDesk Contributor" /></a>
