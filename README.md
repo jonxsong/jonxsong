@@ -15,8 +15,9 @@
 <a href="https://github.com/openai/openai-agents-python/pull/6479/"><img src="./assets/badges/contributor-openai-agents.svg" height="28" alt="OpenAI Agents SDK Contributor" /></a>
 <a href="https://github.com/NVIDIA/NemoClaw/pull/15144"><img src="./assets/badges/contributor-nvidia-nemoclaw.svg" height="28" alt="NVIDIA NemoClaw Contributor" /></a>
 <a href="https://github.com/meta/astryx/pulls?q=is%3Apr+is%3Amerged+author%3Ajonxsong"><img src="./assets/badges/contributor-meta-astryx.svg" height="28" alt="Meta Astryx Contributor" /></a>
-<a href="https://github.com/modelcontextprotocol/rust-sdk/pulls?q=is%3Apr+is%3Amerged+author%3Ajonxsong"><img src="./assets/badges/contributor-mcp-rust-sdk.svg" height="28" alt="MCP Rust SDK Contributor" /></a>
+<a href="https://github.com/microsoft/Huabu/pulls?q=is%3Apr+is%3Amerged+author%3Ajonxsong"><img src="./assets/badges/contributor-microsoft-huabu.svg" height="28" alt="Microsoft Huabu Contributor" /></a>
 <br />
+<a href="https://github.com/modelcontextprotocol/rust-sdk/pulls?q=is%3Apr+is%3Amerged+author%3Ajonxsong"><img src="./assets/badges/contributor-mcp-rust-sdk.svg" height="28" alt="MCP Rust SDK Contributor" /></a>
 <a href="https://github.com/rustdesk/rustdesk/pulls?q=is%3Apr+is%3Amerged+author%3Ajonxsong"><img src="./assets/badges/contributor-rustdesk.svg" height="28" alt="RustDesk Contributor" /></a>
 <a href="https://github.com/openapi/contributors"><img src="./assets/badges/contributor-openapi.svg" height="28" alt="Openapi® Contributor" /></a>
 <a href="https://github.com/desplega-ai/agent-swarm/pulls?q=is%3Apr+is%3Amerged+author%3Ajonxsong"><img src="./assets/badges/contributor-agent-swarm.svg" height="28" alt="Agent Swarm Contributor" /></a>
