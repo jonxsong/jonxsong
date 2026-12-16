@@ -21,6 +21,8 @@
 <a href="https://github.com/rustdesk/rustdesk/pulls?q=is%3Apr+is%3Amerged+author%3Ajonxsong"><img src="./assets/badges/contributor-rustdesk.svg" height="28" alt="RustDesk Contributor" /></a>
 <a href="https://github.com/openapi/contributors"><img src="./assets/badges/contributor-openapi.svg" height="28" alt="Openapi® Contributor" /></a>
 <a href="https://github.com/desplega-ai/agent-swarm/pulls?q=is%3Apr+is%3Amerged+author%3Ajonxsong"><img src="./assets/badges/contributor-agent-swarm.svg" height="28" alt="Agent Swarm Contributor" /></a>
+<br />
+<a href="https://github.com/cheaper-inference/OmniRoute/pull/21140"><img src="./assets/badges/contributor-omniroute.svg" height="28" alt="OmniRoute Contributor" /></a>
 </p>
 </div>
 
