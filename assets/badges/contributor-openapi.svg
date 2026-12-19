@@ -2,6 +2,11 @@
   <title id="title">Openapi®</title>
   <style>
     .panel { width: calc(100% - 2px) }
+    @media (prefers-color-scheme: light) {
+      g > .panel { fill: none; stroke: #D1D9E0 }
+      :root > text { fill: #1F2328 }
+      .mark { color: #1F2328 }
+    }
     @media (min-height: 40px) {
       .mark { transform: translate(calc(50% - 9px), 5px) }
       text { transform: translate(50%, 37px); text-anchor: middle; font: 11px Arial, sans-serif }
@@ -14,7 +19,7 @@
     <rect class="panel" x="1" width="150" height="100%" rx="5" fill="#0B1220" stroke="#2D394B" stroke-width="2"/>
     <rect x="1" width="3" height="100%" fill="#AE78D1"/>
   </g>
-  <g class="mark" transform="translate(14 8)">
+  <g class="mark" color="#FFFFFF" transform="translate(14 8)">
     <svg width="18" height="18" viewBox=".7 7.4 26.6 26.6">
       <!-- Openapi mark from openapi.com/assets/images/header-logo3.svg -->
       <circle cx="14" cy="20.7" r="13.3" fill="#6D3E91"/>

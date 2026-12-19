@@ -14,12 +14,20 @@ function escapeXml(value) {
   return value.replaceAll("&", "&amp;").replaceAll('"', "&quot;").replaceAll("<", "&lt;").replaceAll(">", "&gt;");
 }
 
-function badge({ name, fullName = name, accent, icon, viewBox = "0 0 24 24" }) {
+function badge({
+  name, fullName = name, accent, icon, viewBox = "0 0 24 24",
+  iconColor = "#FFFFFF", lightIconColor = "#1F2328",
+}) {
   // Only the logo has a viewBox so the outer badge can reflow at its displayed size.
   return `<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" role="img" aria-labelledby="title">
   <title id="title">${escapeXml(fullName)}</title>
   <style>
     .panel { width: calc(100% - 2px) }
+    @media (prefers-color-scheme: light) {
+      g > .panel { fill: none; stroke: #D1D9E0 }
+      :root > text { fill: #1F2328 }
+      .mark { color: ${lightIconColor} }
+    }
     @media (min-height: 40px) {
       .mark { transform: translate(calc(50% - 9px), 5px) }
       text { transform: translate(50%, 37px); text-anchor: middle; font: 11px Arial, sans-serif }
@@ -32,7 +40,7 @@ function badge({ name, fullName = name, accent, icon, viewBox = "0 0 24 24" }) {
     <rect class="panel" x="1" width="150" height="100%" rx="5" fill="#0B1220" stroke="#2D394B" stroke-width="2"/>
     <rect x="1" width="3" height="100%" fill="${accent}"/>
   </g>
-  <g class="mark" transform="translate(14 8)">
+  <g class="mark" color="${iconColor}" transform="translate(14 8)">
     <svg width="18" height="18" viewBox="${viewBox}">${icon}
     </svg>
   </g>

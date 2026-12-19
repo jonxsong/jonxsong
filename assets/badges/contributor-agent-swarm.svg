@@ -2,6 +2,11 @@
   <title id="title">Agent Swarm</title>
   <style>
     .panel { width: calc(100% - 2px) }
+    @media (prefers-color-scheme: light) {
+      g > .panel { fill: none; stroke: #D1D9E0 }
+      :root > text { fill: #1F2328 }
+      .mark { color: #A96900 }
+    }
     @media (min-height: 40px) {
       .mark { transform: translate(calc(50% - 9px), 5px) }
       text { transform: translate(50%, 37px); text-anchor: middle; font: 11px Arial, sans-serif }
@@ -14,9 +19,9 @@
     <rect class="panel" x="1" width="150" height="100%" rx="5" fill="#0B1220" stroke="#2D394B" stroke-width="2"/>
     <rect x="1" width="3" height="100%" fill="#EAAA36"/>
   </g>
-  <g class="mark" transform="translate(14 8)">
+  <g class="mark" color="#CE9010" transform="translate(14 8)">
     <svg width="18" height="18" viewBox="0 0 512 512">
-      <g overflow="hidden" fill="none" stroke="#CE9010" stroke-width="30" stroke-linejoin="round">
+      <g overflow="hidden" fill="none" stroke="currentColor" stroke-width="30" stroke-linejoin="round">
         <!-- Vector version of the Agent Swarm mark at agent-swarm.dev/logo.png -->
         <path d="M256 92 397 173v166l-141 81-141-81V173Z"/>
         <path d="M-16 72 94 135 231 56v-66 M281-10v66l137 79 110-63 M-16 113l85 49v188l-85 49 M528 113l-85 49v188l85 49 M-16 440l110-63 137 79v66 M281 522v-66l137-79 110 63"/>

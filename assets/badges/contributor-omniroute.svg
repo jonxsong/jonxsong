@@ -2,6 +2,11 @@
   <title id="title">OmniRoute</title>
   <style>
     .panel { width: calc(100% - 2px) }
+    @media (prefers-color-scheme: light) {
+      g > .panel { fill: none; stroke: #D1D9E0 }
+      :root > text { fill: #1F2328 }
+      .mark { color: #1F2328 }
+    }
     @media (min-height: 40px) {
       .mark { transform: translate(calc(50% - 9px), 5px) }
       text { transform: translate(50%, 37px); text-anchor: middle; font: 11px Arial, sans-serif }
@@ -14,7 +19,7 @@
     <rect class="panel" x="1" width="150" height="100%" rx="5" fill="#0B1220" stroke="#2D394B" stroke-width="2"/>
     <rect x="1" width="3" height="100%" fill="#D8FF00"/>
   </g>
-  <g class="mark" transform="translate(14 8)">
+  <g class="mark" color="#FFFFFF" transform="translate(14 8)">
     <svg width="18" height="18" viewBox="0 0 48 48">
       <!-- OmniRoute product mark from cheaper-inference/OmniRoute packages/ui-kit/src/keak-product-vectors.ts -->
       <rect x=".75" y=".75" width="46.5" height="46.5" rx="10.5" fill="#D8FF00" stroke="#040D10" stroke-width="1.5"/>
