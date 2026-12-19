@@ -1,4 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="100%" height="24" role="img" aria-label="WebSockets">
+  <style>
+    @media (prefers-color-scheme: light) {
+      :root > rect { fill: none; stroke: #D1D9E0 }
+      :root > text { fill: #1F2328 }
+      g { stroke: #7045BF }
+    }
+  </style>
   <rect x=".5" y=".5" width="99" style="width: calc(100% - 1px)" height="23" rx="5" fill="#0B1220" stroke="#293548"/>
   <g transform="translate(6 5) scale(0.583363)" fill="none" stroke="#B59AFF" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
     <path d="M3 8h17m-4.5-4.5L20 8l-4.5 4.5M21 16H4m4.5-4.5L4 16l4.5 4.5"/>

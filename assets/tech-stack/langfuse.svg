@@ -1,4 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="100%" height="24" role="img" aria-label="Langfuse">
+  <style>
+    @media (prefers-color-scheme: light) {
+      :root > rect { fill: none; stroke: #D1D9E0 }
+      :root > text { fill: #1F2328 }
+      path[fill="#4E9CFF"] { fill: #2771D5 }
+      path[fill="#FF5D5F"] { fill: #CD3942 }
+    }
+  </style>
   <rect x=".5" y=".5" width="82" style="width: calc(100% - 1px)" height="23" rx="5" fill="#0B1220" stroke="#293548"/>
   <g transform="translate(6 5) scale(0.027344)">
     <path d="M254.75 302.25L285.25 326.75C285.25 326.75 308.587 309.418 325.75 306.875C343.75 304.208 362.954 314.244 380.75 326.208C407.629 344.279 430.25 367.208 430.25 367.208L456.75 341.208C456.75 341.208 383.686 262.047 325.75 269.208C287.75 273.905 254.75 302.25 254.75 302.25Z" fill="#FF5D5F"/>

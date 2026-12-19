@@ -1,4 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="100%" height="24" role="img" aria-label="TypeScript">
+  <style>
+    @media (prefers-color-scheme: light) {
+      :root > rect { fill: none; stroke: #D1D9E0 }
+      :root > text { fill: #1F2328 }
+      path { fill: #3178C6 }
+    }
+  </style>
   <rect x=".5" y=".5" width="90" style="width: calc(100% - 1px)" height="23" rx="5" fill="#0B1220" stroke="#293548"/>
   <!-- Simple Icons -->
   <svg x="6" y="5" width="14" height="14" viewBox="0 0 24 24" fill="#459BFA">

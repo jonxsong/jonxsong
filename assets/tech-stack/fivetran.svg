@@ -1,4 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="100%" height="24" role="img" aria-label="Fivetran">
+  <style>
+    @media (prefers-color-scheme: light) {
+      :root > rect { fill: none; stroke: #D1D9E0 }
+      :root > text { fill: #1F2328 }
+    }
+  </style>
   <rect x=".5" y=".5" width="76" style="width: calc(100% - 1px)" height="23" rx="5" fill="#0B1220" stroke="#293548"/>
   <g transform="translate(6 5) scale(0.4375)" fill="#306BEA">
     <path d="M15.7849 15.8802H18.974C19.228 15.8855 19.4397 15.6831 19.445 15.429C19.4464 15.3642 19.4344 15.2993 19.4093 15.2398L13.9218.3044C13.8557.1217 13.6823-.0013 13.4878 0H10.2869C10.0328-.0013 9.825.2038 9.8237.4592C9.8237.5148 9.833.569 9.8529.6206L15.339 15.5759C15.4065 15.7625 15.5865 15.8855 15.7849 15.8802Z"/>
