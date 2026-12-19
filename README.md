@@ -44,61 +44,57 @@ When I’m winding down, I like reading manga or watching anime—my favorite is
 
 ## `02 / TECH STACK`
 
-<sub>LANGUAGES</sub><br />
-<picture><img src="https://img.shields.io/badge/Python-0B1220?style=flat-square&logo=python&logoColor=4F7CFF" alt="Python" /></picture>
-<picture><img src="https://img.shields.io/badge/TypeScript-0B1220?style=flat-square&logo=typescript&logoColor=2DD4BF" alt="TypeScript" /></picture>
-<picture><img src="https://img.shields.io/badge/SQL-0B1220?style=flat-square&logo=postgresql&logoColor=FFFFFF" alt="SQL" /></picture>
-<picture><img src="https://img.shields.io/badge/Go-0B1220?style=flat-square&logo=go&logoColor=4F7CFF" alt="Go" /></picture>
-<picture><img src="https://img.shields.io/badge/Rust-0B1220?style=flat-square&logo=rust&logoColor=2DD4BF" alt="Rust" /></picture>
-
-<sub>AI / AGENTS</sub><br />
-<picture><img src="./assets/badges/openai.svg" alt="OpenAI" /></picture>
-<picture><img src="https://img.shields.io/badge/LangChain-0B1220?style=flat-square&logo=langchain&logoColor=2DD4BF" alt="LangChain" /></picture>
-<picture><img src="./assets/badges/rag.svg" alt="RAG" /></picture>
-<picture><img src="https://img.shields.io/badge/MCP-0B1220?style=flat-square&logo=modelcontextprotocol&logoColor=4F7CFF" alt="MCP" /></picture>
-<picture><img src="https://img.shields.io/badge/vLLM-0B1220?style=flat-square&logo=python&logoColor=FFFFFF" alt="vLLM" /></picture>
-<picture><img src="https://img.shields.io/badge/Cortex_AI-0B1220?style=flat-square&logo=snowflake&logoColor=4F7CFF" alt="Snowflake Cortex AI" /></picture>
-<picture><img src="./assets/badges/azure-ai-search.svg" alt="Azure AI" /></picture>
-
-<sub>FRONTEND / APPS</sub><br />
-<picture><img src="https://img.shields.io/badge/React-0B1220?style=flat-square&logo=react&logoColor=2DD4BF" alt="React" /></picture>
-<picture><img src="https://img.shields.io/badge/Next.js-0B1220?style=flat-square&logo=nextdotjs&logoColor=FFFFFF" alt="Next.js" /></picture>
-<picture><img src="https://img.shields.io/badge/React_Native-0B1220?style=flat-square&logo=react&logoColor=4F7CFF" alt="React Native" /></picture>
-<picture><img src="https://img.shields.io/badge/Expo-0B1220?style=flat-square&logo=expo&logoColor=FFFFFF" alt="Expo" /></picture>
-<picture><img src="https://img.shields.io/badge/Streamlit-0B1220?style=flat-square&logo=streamlit&logoColor=2DD4BF" alt="Streamlit" /></picture>
-
-<sub>BACKEND / APIS</sub><br />
-<picture><img src="https://img.shields.io/badge/FastAPI-0B1220?style=flat-square&logo=fastapi&logoColor=2DD4BF" alt="FastAPI" /></picture>
-<picture><img src="https://img.shields.io/badge/Node.js-0B1220?style=flat-square&logo=nodedotjs&logoColor=4F7CFF" alt="Node.js" /></picture>
-<picture><img src="https://img.shields.io/badge/REST_APIs-0B1220?style=flat-square&logo=fastapi&logoColor=FFFFFF" alt="REST APIs" /></picture>
-<picture><img src="https://img.shields.io/badge/WebSockets-0B1220?style=flat-square&logo=socketdotio&logoColor=2DD4BF" alt="WebSockets" /></picture>
-
-<sub>DATA / RETRIEVAL</sub><br />
-<picture><img src="https://img.shields.io/badge/PostgreSQL-0B1220?style=flat-square&logo=postgresql&logoColor=4F7CFF" alt="PostgreSQL" /></picture>
-<picture><img src="https://img.shields.io/badge/pgvector-0B1220?style=flat-square&logo=postgresql&logoColor=2DD4BF" alt="pgvector" /></picture>
-<picture><img src="https://img.shields.io/badge/Snowflake-0B1220?style=flat-square&logo=snowflake&logoColor=FFFFFF" alt="Snowflake" /></picture>
-<picture><img src="./assets/badges/fivetran.svg" alt="Fivetran" /></picture>
-<picture><img src="./assets/badges/dbt.svg" alt="dbt" /></picture>
-
-<sub>ORCHESTRATION / AUTOMATION</sub><br />
-<picture><img src="https://img.shields.io/badge/LangGraph-0B1220?style=flat-square&logo=langchain&logoColor=4F7CFF" alt="LangGraph" /></picture>
-<picture><img src="https://img.shields.io/badge/Apache_Airflow-0B1220?style=flat-square&logo=apacheairflow&logoColor=2DD4BF" alt="Apache Airflow" /></picture>
-<picture><img src="./assets/badges/kubernetes.svg" alt="Kubernetes" /></picture>
-<picture><img src="https://img.shields.io/badge/GitHub_Actions-0B1220?style=flat-square&logo=githubactions&logoColor=FFFFFF" alt="GitHub Actions" /></picture>
-
-<sub>CLOUD / INFRASTRUCTURE</sub><br />
-<picture><img src="./assets/badges/aws.svg" alt="Amazon Web Services" /></picture>
-<picture><img src="./assets/badges/microsoft-azure.svg" alt="Microsoft Azure" /></picture>
-<picture><img src="https://img.shields.io/badge/Google_Cloud-0B1220?style=flat-square&logo=googlecloud&logoColor=FFFFFF" alt="Google Cloud" /></picture>
-<picture><img src="https://img.shields.io/badge/Docker-0B1220?style=flat-square&logo=docker&logoColor=4F7CFF" alt="Docker" /></picture>
-
-<sub>QUALITY / EVALUATION / OBSERVABILITY</sub><br />
-<picture><img src="./assets/badges/langfuse.svg" alt="Langfuse" /></picture>
-<picture><img src="https://img.shields.io/badge/RAGAS-0B1220?style=flat-square&logo=python&logoColor=FFFFFF" alt="RAGAS" /></picture>
-<picture><img src="https://img.shields.io/badge/pytest-0B1220?style=flat-square&logo=pytest&logoColor=4F7CFF" alt="pytest" /></picture>
-<picture><img src="https://img.shields.io/badge/OpenTelemetry-0B1220?style=flat-square&logo=opentelemetry&logoColor=2DD4BF" alt="OpenTelemetry" /></picture>
-
+<p>
+<picture><source media="(max-width: 679px), (min-width: 768px) and (max-width: 1023px)" srcset="./assets/badges/stack-drivers.svg" width="100%" height="24" /><img src="./assets/badges/stack-drivers.svg" width="110" height="24" alt="DAILY DRIVERS" /></picture>
+<picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 839px)" srcset="./assets/badges/codex.svg" width="32%" height="24" /><img src="./assets/badges/codex.svg" width="66" height="24" alt="Codex" /></picture>
+<picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 839px)" srcset="./assets/badges/claude.svg" width="32%" height="24" /><img src="./assets/badges/claude.svg" width="70" height="24" alt="Claude" /></picture>
+<picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 839px)" srcset="./assets/badges/cursor.svg" width="32%" height="24" /><img src="./assets/badges/cursor.svg" width="68" height="24" alt="Cursor" /></picture>
 <br />
+<picture><source media="(max-width: 679px), (min-width: 768px) and (max-width: 1023px)" srcset="./assets/badges/stack-languages.svg" width="100%" height="24" /><img src="./assets/badges/stack-languages.svg" width="110" height="24" alt="LANGUAGES" /></picture>
+<picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 839px)" srcset="./assets/badges/python.svg" width="31%" height="24" /><img src="./assets/badges/python.svg" width="70" height="24" alt="Python" /></picture>
+<picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 839px)" srcset="./assets/badges/typescript.svg" width="40%" height="24" /><img src="./assets/badges/typescript.svg" width="91" height="24" alt="TypeScript" /></picture>
+<picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 839px)" srcset="./assets/badges/sql.svg" width="25%" height="24" /><img src="./assets/badges/sql.svg" width="54" height="24" alt="SQL" /></picture>
+<picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 839px)" srcset="./assets/badges/go.svg" width="49%" height="24" /><img src="./assets/badges/go.svg" width="46" height="24" alt="Go" /></picture>
+<picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 839px)" srcset="./assets/badges/rust.svg" width="49%" height="24" /><img src="./assets/badges/rust.svg" width="56" height="24" alt="Rust" /></picture>
+<br />
+<picture><source media="(max-width: 679px), (min-width: 768px) and (max-width: 1023px)" srcset="./assets/badges/stack-ai.svg" width="100%" height="24" /><img src="./assets/badges/stack-ai.svg" width="110" height="24" alt="AI &amp; AGENTS" /></picture>
+<picture><source media="(max-width: 370px)" srcset="./assets/badges/openai.svg" width="49%" height="24" /><source media="(max-width: 550px), (min-width: 768px) and (max-width: 839px)" srcset="./assets/badges/openai.svg" width="32%" height="24" /><img src="./assets/badges/openai.svg" width="102" height="24" alt="OpenAI SDK" /></picture>
+<picture><source media="(max-width: 370px)" srcset="./assets/badges/langchain.svg" width="49%" height="24" /><source media="(max-width: 550px), (min-width: 768px) and (max-width: 839px)" srcset="./assets/badges/langchain.svg" width="32%" height="24" /><img src="./assets/badges/langchain.svg" width="91" height="24" alt="LangChain" /></picture>
+<picture><source media="(max-width: 370px)" srcset="./assets/badges/langgraph.svg" width="49%" height="24" /><source media="(max-width: 550px), (min-width: 768px) and (max-width: 839px)" srcset="./assets/badges/langgraph.svg" width="32%" height="24" /><img src="./assets/badges/langgraph.svg" width="93" height="24" alt="LangGraph" /></picture>
+<picture><source media="(max-width: 370px)" srcset="./assets/badges/rag.svg" width="49%" height="24" /><source media="(max-width: 550px), (min-width: 768px) and (max-width: 839px)" srcset="./assets/badges/rag.svg" width="32%" height="24" /><img src="./assets/badges/rag.svg" width="55" height="24" alt="RAG" /></picture>
+<picture><source media="(max-width: 370px)" srcset="./assets/badges/mcp.svg" width="49%" height="24" /><source media="(max-width: 550px), (min-width: 768px) and (max-width: 839px)" srcset="./assets/badges/mcp.svg" width="32%" height="24" /><img src="./assets/badges/mcp.svg" width="55" height="24" alt="MCP" /></picture>
+<picture><source media="(max-width: 370px)" srcset="./assets/badges/vllm.svg" width="49%" height="24" /><source media="(max-width: 550px), (min-width: 768px) and (max-width: 839px)" srcset="./assets/badges/vllm.svg" width="32%" height="24" /><img src="./assets/badges/vllm.svg" width="60" height="24" alt="vLLM" /></picture>
+<br />
+<picture><source media="(max-width: 679px), (min-width: 768px) and (max-width: 1023px)" srcset="./assets/badges/stack-frontend.svg" width="100%" height="24" /><img src="./assets/badges/stack-frontend.svg" width="110" height="24" alt="FRONTEND" /></picture>
+<picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 839px)" srcset="./assets/badges/react.svg" width="49%" height="24" /><img src="./assets/badges/react.svg" width="63" height="24" alt="React" /></picture>
+<picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 839px)" srcset="./assets/badges/nextjs.svg" width="49%" height="24" /><img src="./assets/badges/nextjs.svg" width="71" height="24" alt="Next.js" /></picture>
+<picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 839px)" srcset="./assets/badges/react-native.svg" width="49%" height="24" /><img src="./assets/badges/react-native.svg" width="103" height="24" alt="React Native" /></picture>
+<picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 839px)" srcset="./assets/badges/streamlit.svg" width="49%" height="24" /><img src="./assets/badges/streamlit.svg" width="84" height="24" alt="Streamlit" /></picture>
+<br />
+<picture><source media="(max-width: 679px), (min-width: 768px) and (max-width: 1023px)" srcset="./assets/badges/stack-backend.svg" width="100%" height="24" /><img src="./assets/badges/stack-backend.svg" width="110" height="24" alt="BACKEND" /></picture>
+<picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 839px)" srcset="./assets/badges/fastapi.svg" width="49%" height="24" /><img src="./assets/badges/fastapi.svg" width="73" height="24" alt="FastAPI" /></picture>
+<picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 839px)" srcset="./assets/badges/nodejs.svg" width="49%" height="24" /><img src="./assets/badges/nodejs.svg" width="74" height="24" alt="Node.js" /></picture>
+<picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 839px)" srcset="./assets/badges/rest.svg" width="49%" height="24" /><img src="./assets/badges/rest.svg" width="90" height="24" alt="REST APIs" /></picture>
+<picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 839px)" srcset="./assets/badges/websockets.svg" width="49%" height="24" /><img src="./assets/badges/websockets.svg" width="100" height="24" alt="WebSockets" /></picture>
+<br />
+<picture><source media="(max-width: 679px), (min-width: 768px) and (max-width: 1023px)" srcset="./assets/badges/stack-data.svg" width="100%" height="24" /><img src="./assets/badges/stack-data.svg" width="110" height="24" alt="DATA" /></picture>
+<picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 839px)" srcset="./assets/badges/postgresql.svg" width="49%" height="24" /><img src="./assets/badges/postgresql.svg" width="97" height="24" alt="PostgreSQL" /></picture>
+<picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 839px)" srcset="./assets/badges/snowflake.svg" width="49%" height="24" /><img src="./assets/badges/snowflake.svg" width="89" height="24" alt="Snowflake" /></picture>
+<picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 839px)" srcset="./assets/badges/fivetran.svg" width="49%" height="24" /><img src="./assets/badges/fivetran.svg" width="77" height="24" alt="Fivetran" /></picture>
+<picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 839px)" srcset="./assets/badges/dbt.svg" width="49%" height="24" /><img src="./assets/badges/dbt.svg" width="49" height="24" alt="dbt" /></picture>
+<br />
+<picture><source media="(max-width: 679px), (min-width: 768px) and (max-width: 1023px)" srcset="./assets/badges/stack-cloud.svg" width="100%" height="24" /><img src="./assets/badges/stack-cloud.svg" width="110" height="24" alt="CLOUD &amp; CI" /></picture>
+<picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 839px)" srcset="./assets/badges/aws.svg" width="23%" height="24" /><img src="./assets/badges/aws.svg" width="57" height="24" alt="AWS" /></picture>
+<picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 839px)" srcset="./assets/badges/microsoft-azure.svg" width="45%" height="24" /><img src="./assets/badges/microsoft-azure.svg" width="120" height="24" alt="Microsoft Azure" /></picture>
+<picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 839px)" srcset="./assets/badges/docker.svg" width="28%" height="24" /><img src="./assets/badges/docker.svg" width="71" height="24" alt="Docker" /></picture>
+<picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 839px)" srcset="./assets/badges/kubernetes.svg" width="49%" height="24" /><img src="./assets/badges/kubernetes.svg" width="96" height="24" alt="Kubernetes" /></picture>
+<picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 839px)" srcset="./assets/badges/github-actions.svg" width="49%" height="24" /><img src="./assets/badges/github-actions.svg" width="116" height="24" alt="GitHub Actions" /></picture>
+<br />
+<picture><source media="(max-width: 679px), (min-width: 768px) and (max-width: 1023px)" srcset="./assets/badges/stack-tests.svg" width="100%" height="24" /><img src="./assets/badges/stack-tests.svg" width="110" height="24" alt="TESTS &amp; EVALS" /></picture>
+<picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 839px)" srcset="./assets/badges/langfuse.svg" width="35%" height="24" /><img src="./assets/badges/langfuse.svg" width="83" height="24" alt="Langfuse" /></picture>
+<picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 839px)" srcset="./assets/badges/ragas.svg" width="33%" height="24" /><img src="./assets/badges/ragas.svg" width="71" height="24" alt="RAGAS" /></picture>
+<picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 839px)" srcset="./assets/badges/pytest.svg" width="28%" height="24" /><img src="./assets/badges/pytest.svg" width="66" height="24" alt="pytest" /></picture>
+</p>
 
 ## `03 / PROJECTS`
 
