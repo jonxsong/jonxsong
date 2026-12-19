@@ -6,7 +6,7 @@
 
 <a href="https://jonzhang.dev/"><img src="./assets/badges/portfolio.svg" height="28" alt="Portfolio" /></a>
 <a href="https://www.linkedin.com/in/jonxsong/"><img src="./assets/badges/linkedin.svg" height="28" alt="LinkedIn" /></a>
-<a href="https://github.com/jonxsong?tab=repositories"><img src="https://img.shields.io/badge/PROJECTS-0B1220?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="Projects" /></a>
+<a href="https://github.com/jonxsong?tab=repositories"><img src="./assets/badges/projects.svg" height="28" alt="Projects" /></a>
 <a href="https://www.overleaf.com/project/6b2468de2a71503daca25394"><img src="./assets/badges/resume.svg" height="28" alt="Résumé" /></a>
 
 
@@ -70,11 +70,11 @@ When I’m winding down, I like reading manga or watching anime—my favorite is
 <picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 839px)" srcset="./assets/tech-stack/react-native.svg" width="49%" height="24" /><img src="./assets/tech-stack/react-native.svg" width="103" height="24" alt="React Native" /></picture>
 <picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 839px)" srcset="./assets/tech-stack/electron.svg" width="49%" height="24" /><img src="./assets/tech-stack/electron.svg" width="77" height="24" alt="Electron" /></picture>
 <br />
-<picture><source media="(max-width: 679px), (min-width: 768px) and (max-width: 1023px)" srcset="./assets/tech-stack/stack-backend.svg" width="100%" height="24" /><img src="./assets/tech-stack/stack-backend.svg" width="110" height="24" alt="BACKEND" /></picture>
+<picture><source media="(max-width: 679px), (min-width: 768px) and (max-width: 1023px)" srcset="./assets/tech-stack/stack-backend.svg" width="100%" height="24" /><img src="./assets/tech-stack/stack-backend.svg" width="110" height="24" alt="BACKEND &amp; SYSTEMS" /></picture>
 <picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 839px)" srcset="./assets/tech-stack/fastapi.svg" width="49%" height="24" /><img src="./assets/tech-stack/fastapi.svg" width="73" height="24" alt="FastAPI" /></picture>
 <picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 839px)" srcset="./assets/tech-stack/nodejs.svg" width="49%" height="24" /><img src="./assets/tech-stack/nodejs.svg" width="74" height="24" alt="Node.js" /></picture>
-<picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 839px)" srcset="./assets/tech-stack/rest.svg" width="49%" height="24" /><img src="./assets/tech-stack/rest.svg" width="90" height="24" alt="REST APIs" /></picture>
-<picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 839px)" srcset="./assets/tech-stack/websockets.svg" width="49%" height="24" /><img src="./assets/tech-stack/websockets.svg" width="100" height="24" alt="WebSockets" /></picture>
+<picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 839px)" srcset="./assets/tech-stack/grpc.svg" width="49%" height="24" /><img src="./assets/tech-stack/grpc.svg" width="61" height="24" alt="gRPC" /></picture>
+<picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 839px)" srcset="./assets/tech-stack/nats.svg" width="49%" height="24" /><img src="./assets/tech-stack/nats.svg" width="61" height="24" alt="NATS" /></picture>
 <br />
 <picture><source media="(max-width: 679px), (min-width: 768px) and (max-width: 1023px)" srcset="./assets/tech-stack/stack-data.svg" width="100%" height="24" /><img src="./assets/tech-stack/stack-data.svg" width="110" height="24" alt="DATA" /></picture>
 <picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 839px)" srcset="./assets/tech-stack/postgresql.svg" width="49%" height="24" /><img src="./assets/tech-stack/postgresql.svg" width="97" height="24" alt="PostgreSQL" /></picture>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="24" role="img" aria-label="gRPC">
+  <style>
+    @media (prefers-color-scheme: light) {
+      :root > rect { fill: none; stroke: #D1D9E0 }
+      :root > text { fill: #1F2328 }
+      .arrow { color: #244B5A }
+    }
+  </style>
+  <rect x=".5" y=".5" width="60" style="width: calc(100% - 1px)" height="23" rx="5" fill="#0B1220" stroke="#293548"/>
+  <!-- The two diamonds and arrow from the CNCF gRPC mark. -->
+  <svg class="arrow" x="5" y="4" width="16" height="16" viewBox="2 107 108 52" color="#D4F7F6">
+    <path fill="#00B6B5" d="M10.448 115.797h34.468v34.468H10.448z" transform="rotate(-45.213 27.682 133.032)"/>
+    <path fill="#00B6B5" d="M84.176 122.635h20.218v20.218H84.176z" transform="rotate(-45.213 94.285 132.743)"/>
+    <path d="M28.663 118.295L13.959 133.11l14.813 14.704 12.533-.046-13.142-13.037 64.895-.24-5.688 5.726 6.267-.023 7.353-7.408-7.408-7.351-6.266.022 5.73 5.685-64.895.241 13.044-13.135-12.532.047z" fill="currentColor" stroke="currentColor" stroke-width="2"/>
+  </svg>
+  <text x="24" y="16" fill="#F0F4FC" font-family="Verdana, Arial, sans-serif" font-size="11.5">gRPC</text>
+</svg>

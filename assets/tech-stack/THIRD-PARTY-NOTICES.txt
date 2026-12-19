@@ -1,5 +1,9 @@
 Tech stack icon credits
 
+gRPC and NATS marks adapted for small badges from CNCF artwork
+https://github.com/cncf/artwork/tree/main/projects/grpc
+https://github.com/cncf/artwork/tree/main/projects/nats
+
 Simple Icons (CC0)
 https://github.com/simple-icons/simple-icons
 

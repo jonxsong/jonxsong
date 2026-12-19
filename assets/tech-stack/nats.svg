@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="24" role="img" aria-label="NATS">
+  <style>
+    @media (prefers-color-scheme: light) {
+      :root > rect { fill: none; stroke: #D1D9E0 }
+      :root > text { fill: #1F2328 }
+    }
+  </style>
+  <rect x=".5" y=".5" width="60" style="width: calc(100% - 1px)" height="23" rx="5" fill="#0B1220" stroke="#293548"/>
+  <!-- NATS mark from CNCF artwork -->
+  <svg x="6" y="5" width="14" height="14" viewBox="2.42 -0.33 280.40 289.90">
+    <path fill="#34a574" d="M142.8 5.3h134.7v109.2H142.8z"/>
+    <path fill="#27aae1" d="M8.1 5.3h134.7v109.2H8.1z"/>
+    <path d="M142.8 114.6h134.7v109.2H142.8z" fill="#8DC63F"/>
+    <path d="M8.1 114.6h134.7v109.2H8.1z" fill="#375C93"/>
+    <path d="M123 223.2l65.9 61v-61z" fill="#8DC63F"/>
+    <path d="M142.8 223.2l.7 19.2-21.1-19.7z" fill="#375C93"/>
+    <path fill="#fff" d="M198.6 146.5V56.1h32.2V173H182L83.5 81v92.1H51.2v-117h50.5l96.9 90.4z"/>
+  </svg>
+  <text x="24" y="16" fill="#F0F4FC" font-family="Verdana, Arial, sans-serif" font-size="11.5">NATS</text>
+</svg>
