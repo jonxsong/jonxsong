@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="34" role="img" aria-labelledby="title">
+  <title id="title">Open source contributions</title>
+  <style>
+    .heading { transform: translate(calc(50% - 232px), calc(50% - 17px)) }
+    text { fill: #4B5664 }
+    .rules { stroke: #D1D9E0 }
+    .merge { stroke: #8250DF }
+    @media (prefers-color-scheme: dark) {
+      text { fill: #B5BEC9 }
+      .rules { stroke: #30363D }
+      .merge { stroke: #BC8CFF }
+    }
+  </style>
+  <g class="heading">
+    <path class="rules" d="M0 15.5h116m232 0h116"/>
+    <g class="merge" transform="translate(125 7.5)" fill="none" stroke-width="1.5">
+      <circle cx="3.5" cy="3" r="1.9"/>
+      <circle cx="3.5" cy="13" r="1.9"/>
+      <circle cx="12.5" cy="9" r="1.9"/>
+      <path d="M3.5 4.9v6.2m.2-7C5 8.4 7.2 9 10.6 9"/>
+    </g>
+    <text x="150" y="19.5" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="1.2" textLength="189" lengthAdjust="spacingAndGlyphs">OPEN SOURCE CONTRIBUTIONS</text>
+  </g>
+</svg>

@@ -1,18 +1,29 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="191" height="28" viewBox="0 0 191 28" role="img" aria-labelledby="title">
-  <title id="title">Openapi® Contributor</title>
-  <rect width="191" height="28" rx="3" fill="#753F8B"/>
-  <path d="M3 0h116v28H3a3 3 0 0 1-3-3V3a3 3 0 0 1 3-3Z" fill="#0B1220"/>
-  <svg x="8" y="6" width="16" height="16" viewBox=".7 7.4 26.6 26.6">
-    <!-- Openapi mark from openapi.com/assets/images/header-logo3.svg -->
-    <circle cx="14" cy="20.7" r="13.3" fill="#6D3E91"/>
-    <g fill="#FFFFFF">
-      <path d="M14.1 24.3c0-1 .8-1.7 1.7-1.7h6.5c1 0 1.7 .8 1.7 1.7s-.8 1.7-1.7 1.7h-6.5c-.9 .1-1.7-.7-1.7-1.7Z"/>
-      <path d="M13.3 21c-.7 .7-1.8 .7-2.5 0l-4.6-4.6c-.7-.7-.7-1.8 0-2.5s1.8-.7 2.5 0l4.6 4.6c.7 .7 .7 1.8 0 2.5Z"/>
-      <path d="M13.3 18.6c.7 .7 .7 1.8 0 2.5l-4.6 4.6c-.7 .7-1.8 .7-2.5 0s-.7-1.8 0-2.5l4.6-4.6c.7-.7 1.8-.7 2.5 0Z"/>
-    </g>
-  </svg>
-  <g fill="#FFFFFF" font-family="Verdana, Arial, sans-serif" font-size="11">
-    <text x="31" y="18">Openapi®</text>
-    <text x="155" y="18" text-anchor="middle">Contributor</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" role="img" aria-labelledby="title">
+  <title id="title">Openapi®</title>
+  <style>
+    .panel { width: calc(100% - 2px) }
+    @media (min-height: 40px) {
+      .mark { transform: translate(calc(50% - 9px), 5px) }
+      text { transform: translate(50%, 37px); text-anchor: middle; font: 11px Arial, sans-serif }
+    }
+    @media (max-width: 91px) { text { font-size: 10px } }
+    @media (max-width: 81px) { text { font-size: 9px } }
+  </style>
+  <clipPath id="edge"><rect class="panel" x="1" width="150" height="100%" rx="5"/></clipPath>
+  <g clip-path="url(#edge)">
+    <rect class="panel" x="1" width="150" height="100%" rx="5" fill="#0B1220" stroke="#2D394B" stroke-width="2"/>
+    <rect x="1" width="3" height="100%" fill="#AE78D1"/>
   </g>
+  <g class="mark" transform="translate(14 8)">
+    <svg width="18" height="18" viewBox=".7 7.4 26.6 26.6">
+      <!-- Openapi mark from openapi.com/assets/images/header-logo3.svg -->
+      <circle cx="14" cy="20.7" r="13.3" fill="#6D3E91"/>
+      <g fill="#FFFFFF">
+        <path d="M14.1 24.3c0-1 .8-1.7 1.7-1.7h6.5c1 0 1.7 .8 1.7 1.7s-.8 1.7-1.7 1.7h-6.5c-.9 .1-1.7-.7-1.7-1.7Z"/>
+        <path d="M13.3 21c-.7 .7-1.8 .7-2.5 0l-4.6-4.6c-.7-.7-.7-1.8 0-2.5s1.8-.7 2.5 0l4.6 4.6c.7 .7 .7 1.8 0 2.5Z"/>
+        <path d="M13.3 18.6c.7 .7 .7 1.8 0 2.5l-4.6 4.6c-.7 .7-1.8 .7-2.5 0s-.7-1.8 0-2.5l4.6-4.6c.7-.7 1.8-.7 2.5 0Z"/>
+      </g>
+    </svg>
+  </g>
+  <text transform="translate(41 21)" font-family="Verdana, Arial, sans-serif" font-size="12" fill="#F4F7FC">Openapi®</text>
 </svg>
