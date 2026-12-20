@@ -45,11 +45,6 @@ When I’m winding down, I like reading manga or watching anime—my favorite is
 ## `02 / TECH STACK`
 
 <p>
-<picture><source media="(max-width: 679px), (min-width: 768px) and (max-width: 1023px)" srcset="./assets/tech-stack/stack-drivers.svg" width="100%" height="24" /><img src="./assets/tech-stack/stack-drivers.svg" width="110" height="24" alt="DAILY DRIVERS" /></picture>
-<picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 839px)" srcset="./assets/tech-stack/codex.svg" width="32%" height="24" /><img src="./assets/tech-stack/codex.svg" width="66" height="24" alt="Codex" /></picture>
-<picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 839px)" srcset="./assets/tech-stack/claude.svg" width="32%" height="24" /><img src="./assets/tech-stack/claude.svg" width="70" height="24" alt="Claude" /></picture>
-<picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 839px)" srcset="./assets/tech-stack/cursor.svg" width="32%" height="24" /><img src="./assets/tech-stack/cursor.svg" width="68" height="24" alt="Cursor" /></picture>
-<br />
 <picture><source media="(max-width: 679px), (min-width: 768px) and (max-width: 1023px)" srcset="./assets/tech-stack/stack-languages.svg" width="100%" height="24" /><img src="./assets/tech-stack/stack-languages.svg" width="110" height="24" alt="LANGUAGES" /></picture>
 <picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 839px)" srcset="./assets/tech-stack/python.svg" width="31%" height="24" /><img src="./assets/tech-stack/python.svg" width="70" height="24" alt="Python" /></picture>
 <picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 839px)" srcset="./assets/tech-stack/typescript.svg" width="40%" height="24" /><img src="./assets/tech-stack/typescript.svg" width="91" height="24" alt="TypeScript" /></picture>
@@ -72,10 +67,11 @@ When I’m winding down, I like reading manga or watching anime—my favorite is
 <br />
 <picture><source media="(max-width: 679px), (min-width: 768px) and (max-width: 1023px)" srcset="./assets/tech-stack/stack-backbone.svg" width="100%" height="24" /><img src="./assets/tech-stack/stack-backbone.svg" width="110" height="24" alt="BACKBONE" /></picture>
 <picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 839px)" srcset="./assets/tech-stack/fastapi.svg" width="32%" height="24" /><img src="./assets/tech-stack/fastapi.svg" width="73" height="24" alt="FastAPI" /></picture>
+<picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 839px)" srcset="./assets/tech-stack/gin.svg" width="32%" height="24" /><img src="./assets/tech-stack/gin.svg" width="51" height="24" alt="Gin" /></picture>
 <picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 839px)" srcset="./assets/tech-stack/nodejs.svg" width="32%" height="24" /><img src="./assets/tech-stack/nodejs.svg" width="74" height="24" alt="Node.js" /></picture>
 <picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 839px)" srcset="./assets/tech-stack/tokio.svg" width="32%" height="24" /><img src="./assets/tech-stack/tokio.svg" width="61" height="24" alt="Tokio" /></picture>
-<picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 839px)" srcset="./assets/tech-stack/grpc.svg" width="49%" height="24" /><img src="./assets/tech-stack/grpc.svg" width="61" height="24" alt="gRPC" /></picture>
-<picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 839px)" srcset="./assets/tech-stack/nats.svg" width="49%" height="24" /><img src="./assets/tech-stack/nats.svg" width="61" height="24" alt="NATS" /></picture>
+<picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 839px)" srcset="./assets/tech-stack/grpc.svg" width="32%" height="24" /><img src="./assets/tech-stack/grpc.svg" width="61" height="24" alt="gRPC" /></picture>
+<picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 839px)" srcset="./assets/tech-stack/nats.svg" width="32%" height="24" /><img src="./assets/tech-stack/nats.svg" width="61" height="24" alt="NATS" /></picture>
 <br />
 <picture><source media="(max-width: 679px), (min-width: 768px) and (max-width: 1023px)" srcset="./assets/tech-stack/stack-data.svg" width="100%" height="24" /><img src="./assets/tech-stack/stack-data.svg" width="110" height="24" alt="DATA" /></picture>
 <picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 839px)" srcset="./assets/tech-stack/postgresql.svg" width="49%" height="24" /><img src="./assets/tech-stack/postgresql.svg" width="97" height="24" alt="PostgreSQL" /></picture>
@@ -95,6 +91,11 @@ When I’m winding down, I like reading manga or watching anime—my favorite is
 <picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 839px)" srcset="./assets/tech-stack/langfuse.svg" width="35%" height="24" /><img src="./assets/tech-stack/langfuse.svg" width="83" height="24" alt="Langfuse" /></picture>
 <picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 839px)" srcset="./assets/tech-stack/ragas.svg" width="33%" height="24" /><img src="./assets/tech-stack/ragas.svg" width="71" height="24" alt="RAGAS" /></picture>
 <picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 839px)" srcset="./assets/tech-stack/pytest.svg" width="28%" height="24" /><img src="./assets/tech-stack/pytest.svg" width="66" height="24" alt="pytest" /></picture>
+<br />
+<picture><source media="(max-width: 679px), (min-width: 768px) and (max-width: 1023px)" srcset="./assets/tech-stack/stack-drivers.svg" width="100%" height="24" /><img src="./assets/tech-stack/stack-drivers.svg" width="110" height="24" alt="DAILY DRIVERS" /></picture>
+<picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 839px)" srcset="./assets/tech-stack/codex.svg" width="32%" height="24" /><img src="./assets/tech-stack/codex.svg" width="66" height="24" alt="Codex" /></picture>
+<picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 839px)" srcset="./assets/tech-stack/claude.svg" width="32%" height="24" /><img src="./assets/tech-stack/claude.svg" width="70" height="24" alt="Claude" /></picture>
+<picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 839px)" srcset="./assets/tech-stack/cursor.svg" width="32%" height="24" /><img src="./assets/tech-stack/cursor.svg" width="68" height="24" alt="Cursor" /></picture>
 </p>
 
 ## `03 / PROJECTS`
