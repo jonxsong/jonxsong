@@ -71,8 +71,8 @@ When I’m winding down, I like reading manga or watching anime—my favorite is
 <picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 839px)" srcset="./assets/tech-stack/electron.svg" width="49%" height="24" /><img src="./assets/tech-stack/electron.svg" width="77" height="24" alt="Electron" /></picture>
 <br />
 <picture><source media="(max-width: 679px), (min-width: 768px) and (max-width: 1023px)" srcset="./assets/tech-stack/stack-backbone.svg" width="100%" height="24" /><img src="./assets/tech-stack/stack-backbone.svg" width="110" height="24" alt="BACKBONE" /></picture>
-<picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 839px)" srcset="./assets/tech-stack/fastapi.svg" width="49%" height="24" /><img src="./assets/tech-stack/fastapi.svg" width="73" height="24" alt="FastAPI" /></picture>
 <picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 839px)" srcset="./assets/tech-stack/nodejs.svg" width="49%" height="24" /><img src="./assets/tech-stack/nodejs.svg" width="74" height="24" alt="Node.js" /></picture>
+<picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 839px)" srcset="./assets/tech-stack/tokio.svg" width="49%" height="24" /><img src="./assets/tech-stack/tokio.svg" width="61" height="24" alt="Tokio" /></picture>
 <picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 839px)" srcset="./assets/tech-stack/grpc.svg" width="49%" height="24" /><img src="./assets/tech-stack/grpc.svg" width="61" height="24" alt="gRPC" /></picture>
 <picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 839px)" srcset="./assets/tech-stack/nats.svg" width="49%" height="24" /><img src="./assets/tech-stack/nats.svg" width="61" height="24" alt="NATS" /></picture>
 <br />
