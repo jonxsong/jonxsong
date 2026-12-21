@@ -110,11 +110,11 @@ When I’m winding down, I like reading manga, manhwa, or watching anime—my fa
       <a href="https://omnigaze.jonzhang.dev/">Live ↗</a> · <a href="https://github.com/jonxsong/Omnigaze">Source ↗</a>
     </td>
     <td width="50%" valign="top">
-      <a href="https://afterglow-sky-forecast.perkyaisle4.chatgpt.site/"><img src="./assets/projects/afterglow.svg?v=20261114-1" width="100%" alt="Afterglow — AI sunset forecast" /></a>
+      <a href="https://afterglow.jonzhang.dev/"><img src="./assets/projects/afterglow.svg?v=20261114-1" width="100%" alt="Afterglow — AI sunset forecast" /></a>
       <br /><br />
       <p>AI-assisted sunset forecasting with live weather, solar geometry, predicted palettes, vibrancy scores, and viewing windows.</p>
       <p><code>OpenAI</code> <code>Open-Meteo</code> <code>Bilingual</code></p>
-      <a href="https://afterglow-sky-forecast.perkyaisle4.chatgpt.site/">Live ↗</a> · <a href="https://github.com/jonxsong/afterglow">Source ↗</a>
+      <a href="https://afterglow.jonzhang.dev/">Live ↗</a> · <a href="https://github.com/jonxsong/afterglow">Source ↗</a>
     </td>
   </tr>
   <tr>
