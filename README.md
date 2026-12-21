@@ -7,7 +7,7 @@
 <a href="https://jonzhang.dev/"><img src="./assets/badges/portfolio.svg" height="28" alt="Portfolio" /></a>
 <a href="https://www.linkedin.com/in/jonxsong/"><img src="./assets/badges/linkedin.svg" height="28" alt="LinkedIn" /></a>
 <a href="https://github.com/jonxsong?tab=repositories"><img src="./assets/badges/projects.svg" height="28" alt="Projects" /></a>
-<a href="https://www.overleaf.com/project/6b2468de2a71503daca25394"><img src="./assets/badges/resume.svg" height="28" alt="Résumé" /></a>
+<a href="https://github.com/jonxsong/jonxsong/blob/main/assets/Jon_Zhang_Resume.pdf"><img src="./assets/badges/resume.svg" height="28" alt="Résumé" /></a>
 
 
 <!-- <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2800&pause=800&color=7D91B6&center=true&vCenter=true&repeat=true&width=760&height=28&lines=GenAI+Engineer+%C3%97+Full-Stack+Builder;Agentic+systems+%C3%97+enterprise+knowledge+%C3%97+product;Turning+my+ideas+into+working+software" alt="Animated introduction" /> -->
