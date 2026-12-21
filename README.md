@@ -102,67 +102,123 @@ When I’m winding down, I like reading manga, manhwa, or watching anime—my fa
 
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <a href="https://omnigaze.jonzhang.dev/"><img src="./assets/projects/omnigaze.svg?v=20261113-1" width="100%" alt="Omnigaze — AI market intelligence" /></a>
-      <br /><br />
-      <p>A personalized intelligence workspace that turns fragmented market signals into clear, evidence-backed decisions.</p>
-      <p><code>GenAI</code> <code>Full-stack</code> <code>Product design</code></p>
-      <a href="https://omnigaze.jonzhang.dev/">Live ↗</a> · <a href="https://github.com/jonxsong/Omnigaze">Source ↗</a>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://afterglow.jonzhang.dev/"><img src="./assets/projects/afterglow.svg?v=20261114-1" width="100%" alt="Afterglow — AI sunset forecast" /></a>
-      <br /><br />
-      <p>AI-assisted sunset forecasting with live weather, solar geometry, predicted palettes, vibrancy scores, and viewing windows.</p>
-      <p><code>OpenAI</code> <code>Open-Meteo</code> <code>Bilingual</code></p>
-      <a href="https://afterglow.jonzhang.dev/">Live ↗</a> · <a href="https://github.com/jonxsong/afterglow">Source ↗</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://orbit.jonzhang.dev/"><img src="./assets/projects/orbit.svg?v=20261113-3" width="100%" alt="Orbit — personal life operating system" /></a>
-      <br /><br />
-      <p>An iPhone-first, offline-first personal operating system connecting goals, tasks, habits, milestones, and private reflections.</p>
-      <p><code>Expo</code> <code>React Native</code> <code>SQLite</code> <code>Go</code></p>
-      <a href="https://orbit.jonzhang.dev/">Live ↗</a> · <a href="https://github.com/jonxsong/orbit">Source ↗</a>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://courtvision.jonzhang.dev/"><img src="./assets/projects/courtvision.svg?v=20261113-1" width="100%" alt="CourtVision — AI basketball intelligence" /></a>
-      <br /><br />
-      <p>An NBA intelligence platform with real stats, live games, interactive comparisons, shot charts, and an AI research assistant.</p>
-      <p><code>OpenAI</code> <code>Live NBA data</code> <code>Full-stack</code></p>
-      <a href="https://courtvision.jonzhang.dev/">Live ↗</a> · <a href="https://github.com/jonxsong/CourtVision">Source ↗</a>
+    <td width="960">
+      <a href="https://omnigaze.jonzhang.dev/"><picture>
+        <source media="(prefers-reduced-motion: reduce) and (max-width: 374px)" srcset="./assets/projects/omnigaze.svg?v=2#still" width="36" height="131" />
+        <source media="(prefers-reduced-motion: reduce) and (max-width: 550px), (prefers-reduced-motion: reduce) and (min-width: 768px) and (max-width: 839px)" srcset="./assets/projects/omnigaze.svg?v=2#still" width="40" height="90" />
+        <source media="(prefers-reduced-motion: reduce)" srcset="./assets/projects/omnigaze.svg?v=2#still" width="88" height="68" />
+        <source media="(max-width: 374px)" srcset="./assets/projects/omnigaze.svg?v=2" width="36" height="131" />
+        <source media="(max-width: 550px), (min-width: 768px) and (max-width: 839px)" srcset="./assets/projects/omnigaze.svg?v=2" width="40" height="90" />
+        <img align="left" src="./assets/projects/omnigaze.svg?v=2" width="88" height="68" alt="Omnigaze" />
+      </picture></a>
+      <strong>Omnigaze</strong> &nbsp;<a href="https://omnigaze.jonzhang.dev/">Live&nbsp;↗</a>&nbsp;·&nbsp;<a href="https://github.com/jonxsong/Omnigaze">Source&nbsp;↗</a><br />
+      See what moved your stocks and trace each claim to its source.<br />
+      <code>GenAI</code> <code>Full&#8209;stack</code> <code>Product&nbsp;design</code>
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      <a href="https://relay.jonzhang.dev/"><img src="./assets/projects/relay.svg?v=20261114-1" width="100%" alt="Relay — durable AI workflow engine" /></a>
-      <br /><br />
-      <p>A self-hostable execution engine for durable AI agent workflows with immutable DAGs, crash-safe workers, and replayable observability.</p>
-      <p><code>Go</code> <code>PostgreSQL</code> <code>NATS JetStream</code> <code>MCP</code></p>
-      <a href="https://relay.jonzhang.dev/">Live ↗</a> · <a href="https://github.com/jonxsong/Relay">Source ↗</a>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://affinity.jonzhang.dev/"><img src="./assets/projects/affinity.svg?v=20261114-1" width="100%" alt="Affinity — explainable recommendation platform" /></a>
-      <br /><br />
-      <p>An open-source, local-first personalization platform for training modern retrieval models and serving explainable recommendations.</p>
-      <p><code>Rust</code> <code>PyTorch</code> <code>Next.js</code> <code>PostgreSQL</code></p>
-      <a href="https://affinity.jonzhang.dev/">Live ↗</a> · <a href="https://github.com/jonxsong/Affinity">Source ↗</a>
+    <td width="960">
+      <a href="https://afterglow.jonzhang.dev/"><picture>
+        <source media="(prefers-reduced-motion: reduce) and (max-width: 374px)" srcset="./assets/projects/afterglow.svg?v=2#still" width="36" height="131" />
+        <source media="(prefers-reduced-motion: reduce) and (max-width: 550px), (prefers-reduced-motion: reduce) and (min-width: 768px) and (max-width: 839px)" srcset="./assets/projects/afterglow.svg?v=2#still" width="40" height="90" />
+        <source media="(prefers-reduced-motion: reduce)" srcset="./assets/projects/afterglow.svg?v=2#still" width="88" height="68" />
+        <source media="(max-width: 374px)" srcset="./assets/projects/afterglow.svg?v=2" width="36" height="131" />
+        <source media="(max-width: 550px), (min-width: 768px) and (max-width: 839px)" srcset="./assets/projects/afterglow.svg?v=2" width="40" height="90" />
+        <img align="left" src="./assets/projects/afterglow.svg?v=2" width="88" height="68" alt="Afterglow" />
+      </picture></a>
+      <strong>Afterglow</strong> &nbsp;<a href="https://afterglow.jonzhang.dev/">Live&nbsp;↗</a>&nbsp;·&nbsp;<a href="https://github.com/jonxsong/afterglow">Source&nbsp;↗</a><br />
+      Forecast sunset colors and find the best time to watch.<br />
+      <code>OpenAI</code> <code>Open-Meteo</code> <code>Bilingual</code>
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      <a href="https://datacurrent.jonzhang.dev/"><img src="./assets/projects/datacurrent.svg?v=20261115-1" width="100%" alt="DataCurrent — evidence-first database performance intelligence" /></a>
-      <br /><br />
-      <p>Evidence-first database performance intelligence connecting workload regressions, execution plans, lineage, cited AI recommendations, and isolated verification.</p>
-      <p><code>PostgreSQL</code> <code>Snowflake</code> <code>OpenAI Agents</code> <code>FastAPI</code></p>
-      <a href="https://datacurrent.jonzhang.dev/">Live ↗</a> · <a href="https://github.com/jonxsong/DataCurrent">Source ↗</a>
+    <td width="960">
+      <a href="https://orbit.jonzhang.dev/"><picture>
+        <source media="(prefers-reduced-motion: reduce) and (max-width: 374px)" srcset="./assets/projects/orbit.svg?v=2#still" width="36" height="131" />
+        <source media="(prefers-reduced-motion: reduce) and (max-width: 550px), (prefers-reduced-motion: reduce) and (min-width: 768px) and (max-width: 839px)" srcset="./assets/projects/orbit.svg?v=2#still" width="40" height="90" />
+        <source media="(prefers-reduced-motion: reduce)" srcset="./assets/projects/orbit.svg?v=2#still" width="88" height="68" />
+        <source media="(max-width: 374px)" srcset="./assets/projects/orbit.svg?v=2" width="36" height="131" />
+        <source media="(max-width: 550px), (min-width: 768px) and (max-width: 839px)" srcset="./assets/projects/orbit.svg?v=2" width="40" height="90" />
+        <img align="left" src="./assets/projects/orbit.svg?v=2" width="88" height="68" alt="Orbit" />
+      </picture></a>
+      <strong>Orbit</strong> &nbsp;<a href="https://orbit.jonzhang.dev/">Live&nbsp;↗</a>&nbsp;·&nbsp;<a href="https://github.com/jonxsong/orbit">Source&nbsp;↗</a><br />
+      Track goals, habits, and journal entries offline on iPhone.<br />
+      <code>Expo</code> <code>React&nbsp;Native</code> <code>SQLite</code> <code>Go</code>
     </td>
-    <td width="50%" valign="top">
-      <a href="https://axion.jonzhang.dev/"><img src="./assets/projects/axion.svg?v=20261115-1" width="100%" alt="Axion — vector search engineered from first principles" /></a>
-      <br /><br />
-      <p>A durable Rust vector engine with native HNSW, RocksDB, REST and gRPC APIs, a typed Python SDK, and evidence-backed performance.</p>
-      <p><code>Rust</code> <code>HNSW</code> <code>RocksDB</code> <code>gRPC</code></p>
-      <a href="https://axion.jonzhang.dev/">Live ↗</a> · <a href="https://github.com/jonxsong/Axion">Source ↗</a>
+  </tr>
+  <tr>
+    <td width="960">
+      <a href="https://courtvision.jonzhang.dev/"><picture>
+        <source media="(prefers-reduced-motion: reduce) and (max-width: 374px)" srcset="./assets/projects/courtvision.svg?v=2#still" width="36" height="131" />
+        <source media="(prefers-reduced-motion: reduce) and (max-width: 550px), (prefers-reduced-motion: reduce) and (min-width: 768px) and (max-width: 839px)" srcset="./assets/projects/courtvision.svg?v=2#still" width="40" height="90" />
+        <source media="(prefers-reduced-motion: reduce)" srcset="./assets/projects/courtvision.svg?v=2#still" width="88" height="68" />
+        <source media="(max-width: 374px)" srcset="./assets/projects/courtvision.svg?v=2" width="36" height="131" />
+        <source media="(max-width: 550px), (min-width: 768px) and (max-width: 839px)" srcset="./assets/projects/courtvision.svg?v=2" width="40" height="90" />
+        <img align="left" src="./assets/projects/courtvision.svg?v=2" width="88" height="68" alt="CourtVision" />
+      </picture></a>
+      <strong>CourtVision</strong> &nbsp;<a href="https://courtvision.jonzhang.dev/">Live&nbsp;↗</a>&nbsp;·&nbsp;<a href="https://github.com/jonxsong/CourtVision">Source&nbsp;↗</a><br />
+      Compare NBA players with live stats and shot charts.<br />
+      <code>OpenAI</code> <code>Live&nbsp;NBA&nbsp;data</code> <code>Full&#8209;stack</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="960">
+      <a href="https://relay.jonzhang.dev/"><picture>
+        <source media="(prefers-reduced-motion: reduce) and (max-width: 374px)" srcset="./assets/projects/relay.svg?v=2#still" width="36" height="131" />
+        <source media="(prefers-reduced-motion: reduce) and (max-width: 550px), (prefers-reduced-motion: reduce) and (min-width: 768px) and (max-width: 839px)" srcset="./assets/projects/relay.svg?v=2#still" width="40" height="90" />
+        <source media="(prefers-reduced-motion: reduce)" srcset="./assets/projects/relay.svg?v=2#still" width="88" height="68" />
+        <source media="(max-width: 374px)" srcset="./assets/projects/relay.svg?v=2" width="36" height="131" />
+        <source media="(max-width: 550px), (min-width: 768px) and (max-width: 839px)" srcset="./assets/projects/relay.svg?v=2" width="40" height="90" />
+        <img align="left" src="./assets/projects/relay.svg?v=2" width="88" height="68" alt="Relay" />
+      </picture></a>
+      <strong>Relay</strong> &nbsp;<a href="https://relay.jonzhang.dev/">Live&nbsp;↗</a>&nbsp;·&nbsp;<a href="https://github.com/jonxsong/Relay">Source&nbsp;↗</a><br />
+      Run AI workflows that resume after a worker crashes.<br />
+      <code>Go</code> <code>PostgreSQL</code> <code>NATS&nbsp;JetStream</code> <code>MCP</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="960">
+      <a href="https://affinity.jonzhang.dev/"><picture>
+        <source media="(prefers-reduced-motion: reduce) and (max-width: 374px)" srcset="./assets/projects/affinity.svg?v=2#still" width="36" height="131" />
+        <source media="(prefers-reduced-motion: reduce) and (max-width: 550px), (prefers-reduced-motion: reduce) and (min-width: 768px) and (max-width: 839px)" srcset="./assets/projects/affinity.svg?v=2#still" width="40" height="90" />
+        <source media="(prefers-reduced-motion: reduce)" srcset="./assets/projects/affinity.svg?v=2#still" width="88" height="68" />
+        <source media="(max-width: 374px)" srcset="./assets/projects/affinity.svg?v=2" width="36" height="131" />
+        <source media="(max-width: 550px), (min-width: 768px) and (max-width: 839px)" srcset="./assets/projects/affinity.svg?v=2" width="40" height="90" />
+        <img align="left" src="./assets/projects/affinity.svg?v=2" width="88" height="68" alt="Affinity" />
+      </picture></a>
+      <strong>Affinity</strong> &nbsp;<a href="https://affinity.jonzhang.dev/">Live&nbsp;↗</a>&nbsp;·&nbsp;<a href="https://github.com/jonxsong/Affinity">Source&nbsp;↗</a><br />
+      Train recommendation models and explain each result.<br />
+      <code>Rust</code> <code>PyTorch</code> <code>Next.js</code> <code>PostgreSQL</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="960">
+      <a href="https://datacurrent.jonzhang.dev/"><picture>
+        <source media="(prefers-reduced-motion: reduce) and (max-width: 374px)" srcset="./assets/projects/datacurrent.svg?v=2#still" width="36" height="131" />
+        <source media="(prefers-reduced-motion: reduce) and (max-width: 550px), (prefers-reduced-motion: reduce) and (min-width: 768px) and (max-width: 839px)" srcset="./assets/projects/datacurrent.svg?v=2#still" width="40" height="90" />
+        <source media="(prefers-reduced-motion: reduce)" srcset="./assets/projects/datacurrent.svg?v=2#still" width="88" height="68" />
+        <source media="(max-width: 374px)" srcset="./assets/projects/datacurrent.svg?v=2" width="36" height="131" />
+        <source media="(max-width: 550px), (min-width: 768px) and (max-width: 839px)" srcset="./assets/projects/datacurrent.svg?v=2" width="40" height="90" />
+        <img align="left" src="./assets/projects/datacurrent.svg?v=2" width="88" height="68" alt="DataCurrent" />
+      </picture></a>
+      <strong>DataCurrent</strong> &nbsp;<a href="https://datacurrent.jonzhang.dev/">Live&nbsp;↗</a>&nbsp;·&nbsp;<a href="https://github.com/jonxsong/DataCurrent">Source&nbsp;↗</a><br />
+      Trace slow queries to their cause and test fixes in isolation.<br />
+      <code>PostgreSQL</code> <code>Snowflake</code> <code>OpenAI&nbsp;Agents</code> <code>FastAPI</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="960">
+      <a href="https://axion.jonzhang.dev/"><picture>
+        <source media="(prefers-reduced-motion: reduce) and (max-width: 374px)" srcset="./assets/projects/axion.svg?v=2#still" width="36" height="131" />
+        <source media="(prefers-reduced-motion: reduce) and (max-width: 550px), (prefers-reduced-motion: reduce) and (min-width: 768px) and (max-width: 839px)" srcset="./assets/projects/axion.svg?v=2#still" width="40" height="90" />
+        <source media="(prefers-reduced-motion: reduce)" srcset="./assets/projects/axion.svg?v=2#still" width="88" height="68" />
+        <source media="(max-width: 374px)" srcset="./assets/projects/axion.svg?v=2" width="36" height="131" />
+        <source media="(max-width: 550px), (min-width: 768px) and (max-width: 839px)" srcset="./assets/projects/axion.svg?v=2" width="40" height="90" />
+        <img align="left" src="./assets/projects/axion.svg?v=2" width="88" height="68" alt="Axion" />
+      </picture></a>
+      <strong>Axion</strong> &nbsp;<a href="https://axion.jonzhang.dev/">Live&nbsp;↗</a>&nbsp;·&nbsp;<a href="https://github.com/jonxsong/Axion">Source&nbsp;↗</a><br />
+      Search vectors with a Rust engine over REST or gRPC.<br />
+      <code>Rust</code> <code>HNSW</code> <code>RocksDB</code> <code>gRPC</code>
     </td>
   </tr>
 </table>

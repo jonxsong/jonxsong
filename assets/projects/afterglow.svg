@@ -1,49 +1,37 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="600" height="260" viewBox="0 0 600 260" role="img" aria-labelledby="title desc">
-  <title id="title">Afterglow - AI sunset forecast</title>
-  <desc id="desc">An animated sunset horizon with a glowing sun and forecast palette.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" id="still" width="88" height="68" viewBox="0 0 88 68" preserveAspectRatio="xMidYMin meet" role="img" aria-labelledby="title desc">
+  <title id="title">Afterglow</title>
+  <desc id="desc">The sun sinks behind the mountains as its reflection ripples on the water.</desc>
   <defs>
-    <linearGradient id="bg" x1="80" y1="0" x2="560" y2="260" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#24183F"/><stop offset=".52" stop-color="#8F3D70"/><stop offset="1" stop-color="#F08A5D"/>
+    <clipPath id="frame"><rect width="88" height="68" rx="6"/></clipPath>
+    <linearGradient id="bg" x2="1" y2=".5">
+      <stop stop-color="#492046"/><stop offset="1" stop-color="#f48b58"/>
     </linearGradient>
-    <linearGradient id="horizon" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#7C6FFF"/><stop offset=".52" stop-color="#F59E78"/><stop offset="1" stop-color="#FFD18A"/></linearGradient>
-    <radialGradient id="sun"><stop stop-color="#FFF5C7"/><stop offset=".38" stop-color="#FFD58A"/><stop offset="1" stop-color="#FF9B72" stop-opacity="0"/></radialGradient>
-    <pattern id="stars" width="55" height="48" patternUnits="userSpaceOnUse"><circle cx="8" cy="9" r=".8" fill="#FFFFFF" fill-opacity=".34"/><circle cx="43" cy="29" r=".6" fill="#FFF1E8" fill-opacity=".24"/></pattern>
-    <filter id="blur"><feGaussianBlur stdDeviation="11"/></filter>
-    <clipPath id="clip"><rect width="600" height="260" rx="18"/></clipPath>
+    <radialGradient id="light">
+      <stop stop-color="#fff3ae"/><stop offset=".4" stop-color="#ffb856" stop-opacity=".76"/><stop offset="1" stop-color="#ffad48" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="water" x2="0" y2="1">
+      <stop stop-color="#74355c"/><stop offset="1" stop-color="#392345"/>
+    </linearGradient>
   </defs>
-  <g clip-path="url(#clip)">
-    <rect width="600" height="260" fill="url(#bg)"/>
-    <rect width="600" height="170" fill="url(#stars)"><animate attributeName="opacity" values=".4;.85;.4" dur="7s" repeatCount="indefinite"/></rect>
-
-    <text x="32" y="31" fill="#DCC3DE" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" letter-spacing="2">02 / AI · WEATHER EXPERIENCE</text>
-    <text x="32" y="75" fill="#FFF8F4" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="34" font-weight="650">Afterglow</text>
-    <text x="32" y="105" fill="#F1DFE9" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13">AI-assisted sunset forecasting with color,</text>
-    <text x="32" y="124" fill="#F1DFE9" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13">vibrancy, and the ideal viewing window.</text>
-
-    <g transform="translate(32 157)">
-      <text y="10" fill="#E5D0E3" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="9" letter-spacing="1.2">PREDICTED PALETTE</text>
-      <g transform="translate(0 21)">
-        <circle cx="8" cy="8" r="8" fill="#5B5BD6"/><circle cx="30" cy="8" r="8" fill="#A85F9E"/><circle cx="52" cy="8" r="8" fill="#E77A73"/><circle cx="74" cy="8" r="8" fill="#F4AD79"/><circle cx="96" cy="8" r="8" fill="#FFE0A3"/>
-      </g>
+  <style>
+    .sun { animation: sunset 10s ease-in-out infinite alternate }
+    .glints { animation: ripple 3.4s ease-in-out infinite alternate; transform-origin:55px 50px }
+    @keyframes sunset { from { transform:translateY(-9px) } to { transform:translateY(14px) } }
+    @keyframes ripple { from { transform:scaleX(.74); opacity:.65 } to { transform:scaleX(1.14); opacity:1 } }
+    :root:target * { animation: none !important }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+  </style>
+  <g clip-path="url(#frame)">
+    <rect width="88" height="68" fill="url(#bg)"/>
+    <g class="sun">
+      <circle cx="55" cy="32" r="48" fill="url(#light)"/>
+      <circle cx="55" cy="32" r="23" fill="#ffce75" opacity=".27"/>
+      <circle cx="55" cy="32" r="15" fill="#ffefb3"/>
     </g>
-
-    <g>
-      <circle cx="488" cy="138" r="72" fill="url(#sun)" filter="url(#blur)"><animate attributeName="r" values="64;78;64" dur="5s" repeatCount="indefinite"/></circle>
-      <circle cx="488" cy="140" r="25" fill="#FFE9A9"><animate attributeName="cy" values="144;134;144" dur="6s" repeatCount="indefinite"/></circle>
-      <path d="M346 174C397 164 425 181 469 171C512 162 548 174 600 158V260H346Z" fill="#2A173E" fill-opacity=".78"/>
-      <path d="M346 174C397 164 425 181 469 171C512 162 548 174 600 158" fill="none" stroke="url(#horizon)" stroke-width="2" stroke-opacity=".75"/>
-      <g transform="translate(372 55)">
-        <rect width="174" height="45" rx="12" fill="#281839" fill-opacity=".58" stroke="#FFF4EA" stroke-opacity=".18"/>
-        <text x="14" y="18" fill="#DCC3DE" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="8" letter-spacing="1.2">VIBRANCY</text>
-        <text x="14" y="37" fill="#FFD79D" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="18" font-weight="700">87</text>
-        <text x="78" y="30" fill="#FFE7C2" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10">7:42 — 8:10 PM</text>
-      </g>
-    </g>
-
-    <g font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10" fill="#E5D0E3">
-      <text x="32" y="229">OPENAI</text><text x="97" y="229">OPEN-METEO</text><text x="190" y="229">BILINGUAL</text>
-    </g>
-    <rect x=".75" y=".75" width="598.5" height="258.5" rx="17.25" fill="none" stroke="#FFF4EA" stroke-opacity=".18" stroke-width="1.5"/>
-    <rect y="257" width="600" height="3" fill="url(#horizon)"><animate attributeName="opacity" values=".55;1;.55" dur="4s" repeatCount="indefinite"/></rect>
+    <path d="M-3 20H23M10 16H33M72 10H90" stroke="#ffd6a9" stroke-width="1.6" stroke-linecap="round" opacity=".5"/>
+    <path d="M0 41 18 36 36 41 46 39 64 42 88 31V68H0Z" fill="#b34d65"/>
+    <path d="M0 38 12 42 26 40 50 46 73 41 88 35V68H0Z" fill="#642b59"/>
+    <path d="M0 46H88V68H0Z" fill="url(#water)"/>
+    <path class="glints" d="M30 47H78M39 50H71M46 53H62M50 56H57M51 60H59" stroke="#ffc071" fill="none" stroke-width="1.6" stroke-linecap="round"/>
   </g>
 </svg>
