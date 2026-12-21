@@ -25,7 +25,31 @@ When I’m winding down, I like reading manga, manhwa, or watching anime—my fa
 
 <br />
 
-## `02 / TECH STACK`
+## `02 / UPSTREAM`
+
+<div align="center">
+
+<!-- Edit scripts/contributors.mjs and run node scripts/generate-contributor-badges.mjs -->
+<!-- contributions:start -->
+<p>
+<picture><img src="./assets/badges/open-source-contributions.svg" width="464" alt="Open source contributions" /></picture><br />
+<a href="https://github.com/openai/openai-agents-python/pull/6479/"><picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 850px)" width="32%" height="44" srcset="./assets/badges/contributor-openai-agents.svg" /><img src="./assets/badges/contributor-openai-agents.svg" width="152" height="34" alt="OpenAI Agents SDK" /></picture></a>
+<a href="https://github.com/NVIDIA/NemoClaw/pull/15144"><picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 850px)" width="32%" height="44" srcset="./assets/badges/contributor-nvidia-nemoclaw.svg" /><img src="./assets/badges/contributor-nvidia-nemoclaw.svg" width="152" height="34" alt="NVIDIA NemoClaw" /></picture></a>
+<a href="https://github.com/meta/astryx/pulls?q=is%3Apr+is%3Amerged+author%3Ajonxsong"><picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 850px)" width="32%" height="44" srcset="./assets/badges/contributor-meta-astryx.svg" /><img src="./assets/badges/contributor-meta-astryx.svg" width="152" height="34" alt="Meta Astryx" /></picture></a>
+<br />
+<a href="https://github.com/microsoft/Huabu/pulls?q=is%3Apr+is%3Amerged+author%3Ajonxsong"><picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 850px)" width="32%" height="44" srcset="./assets/badges/contributor-microsoft-huabu.svg" /><img src="./assets/badges/contributor-microsoft-huabu.svg" width="152" height="34" alt="Microsoft Huabu" /></picture></a>
+<a href="https://github.com/modelcontextprotocol/rust-sdk/pulls?q=is%3Apr+is%3Amerged+author%3Ajonxsong"><picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 850px)" width="32%" height="44" srcset="./assets/badges/contributor-mcp-rust-sdk.svg" /><img src="./assets/badges/contributor-mcp-rust-sdk.svg" width="152" height="34" alt="MCP Rust SDK" /></picture></a>
+<a href="https://github.com/rustdesk/rustdesk/pulls?q=is%3Apr+is%3Amerged+author%3Ajonxsong"><picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 850px)" width="32%" height="44" srcset="./assets/badges/contributor-rustdesk.svg" /><img src="./assets/badges/contributor-rustdesk.svg" width="152" height="34" alt="RustDesk" /></picture></a>
+<br />
+<a href="https://github.com/openapi/contributors"><picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 850px)" width="32%" height="44" srcset="./assets/badges/contributor-openapi.svg" /><img src="./assets/badges/contributor-openapi.svg" width="152" height="34" alt="Openapi®" /></picture></a>
+<a href="https://github.com/desplega-ai/agent-swarm/pulls?q=is%3Apr+is%3Amerged+author%3Ajonxsong"><picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 850px)" width="32%" height="44" srcset="./assets/badges/contributor-agent-swarm.svg" /><img src="./assets/badges/contributor-agent-swarm.svg" width="152" height="34" alt="Agent Swarm" /></picture></a>
+<a href="https://github.com/cheaper-inference/OmniRoute/pull/21140"><picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 850px)" width="32%" height="44" srcset="./assets/badges/contributor-omniroute.svg" /><img src="./assets/badges/contributor-omniroute.svg" width="152" height="34" alt="OmniRoute" /></picture></a>
+</p>
+<!-- contributions:end -->
+
+</div>
+
+## `03 / TECH STACK`
 
 <p>
 <picture><source media="(max-width: 679px), (min-width: 768px) and (max-width: 1023px)" srcset="./assets/tech-stack/stack-languages.svg" width="100%" height="24" /><img src="./assets/tech-stack/stack-languages.svg" width="110" height="24" alt="LANGUAGES" /></picture>
@@ -80,30 +104,6 @@ When I’m winding down, I like reading manga, manhwa, or watching anime—my fa
 <picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 839px)" srcset="./assets/tech-stack/claude.svg" width="32%" height="24" /><img src="./assets/tech-stack/claude.svg" width="70" height="24" alt="Claude" /></picture>
 <picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 839px)" srcset="./assets/tech-stack/cursor.svg" width="32%" height="24" /><img src="./assets/tech-stack/cursor.svg" width="68" height="24" alt="Cursor" /></picture>
 </p>
-
-## `03 / UPSTREAM`
-
-<div align="center">
-
-<!-- Edit scripts/contributors.mjs and run node scripts/generate-contributor-badges.mjs -->
-<!-- contributions:start -->
-<p>
-<picture><img src="./assets/badges/open-source-contributions.svg" width="464" alt="Open source contributions" /></picture><br />
-<a href="https://github.com/openai/openai-agents-python/pull/6479/"><picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 850px)" width="32%" height="44" srcset="./assets/badges/contributor-openai-agents.svg" /><img src="./assets/badges/contributor-openai-agents.svg" width="152" height="34" alt="OpenAI Agents SDK" /></picture></a>
-<a href="https://github.com/NVIDIA/NemoClaw/pull/15144"><picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 850px)" width="32%" height="44" srcset="./assets/badges/contributor-nvidia-nemoclaw.svg" /><img src="./assets/badges/contributor-nvidia-nemoclaw.svg" width="152" height="34" alt="NVIDIA NemoClaw" /></picture></a>
-<a href="https://github.com/meta/astryx/pulls?q=is%3Apr+is%3Amerged+author%3Ajonxsong"><picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 850px)" width="32%" height="44" srcset="./assets/badges/contributor-meta-astryx.svg" /><img src="./assets/badges/contributor-meta-astryx.svg" width="152" height="34" alt="Meta Astryx" /></picture></a>
-<br />
-<a href="https://github.com/microsoft/Huabu/pulls?q=is%3Apr+is%3Amerged+author%3Ajonxsong"><picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 850px)" width="32%" height="44" srcset="./assets/badges/contributor-microsoft-huabu.svg" /><img src="./assets/badges/contributor-microsoft-huabu.svg" width="152" height="34" alt="Microsoft Huabu" /></picture></a>
-<a href="https://github.com/modelcontextprotocol/rust-sdk/pulls?q=is%3Apr+is%3Amerged+author%3Ajonxsong"><picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 850px)" width="32%" height="44" srcset="./assets/badges/contributor-mcp-rust-sdk.svg" /><img src="./assets/badges/contributor-mcp-rust-sdk.svg" width="152" height="34" alt="MCP Rust SDK" /></picture></a>
-<a href="https://github.com/rustdesk/rustdesk/pulls?q=is%3Apr+is%3Amerged+author%3Ajonxsong"><picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 850px)" width="32%" height="44" srcset="./assets/badges/contributor-rustdesk.svg" /><img src="./assets/badges/contributor-rustdesk.svg" width="152" height="34" alt="RustDesk" /></picture></a>
-<br />
-<a href="https://github.com/openapi/contributors"><picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 850px)" width="32%" height="44" srcset="./assets/badges/contributor-openapi.svg" /><img src="./assets/badges/contributor-openapi.svg" width="152" height="34" alt="Openapi®" /></picture></a>
-<a href="https://github.com/desplega-ai/agent-swarm/pulls?q=is%3Apr+is%3Amerged+author%3Ajonxsong"><picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 850px)" width="32%" height="44" srcset="./assets/badges/contributor-agent-swarm.svg" /><img src="./assets/badges/contributor-agent-swarm.svg" width="152" height="34" alt="Agent Swarm" /></picture></a>
-<a href="https://github.com/cheaper-inference/OmniRoute/pull/21140"><picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 850px)" width="32%" height="44" srcset="./assets/badges/contributor-omniroute.svg" /><img src="./assets/badges/contributor-omniroute.svg" width="152" height="34" alt="OmniRoute" /></picture></a>
-</p>
-<!-- contributions:end -->
-
-</div>
 
 ## `04 / PROJECTS`
 
