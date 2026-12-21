@@ -15,17 +15,7 @@
 
 <br />
 
-## `01 / ABOUT ME`
-
-I work across AI, data, backend systems, and product development—taking ideas from mock-ups to production-ready software. I enjoy the challenge of turning complex problems into reliable, useful products, particularly chasing the feeling of owning something I’ve shipped end to end. A current focus of mine is contributing to open sources that are leading the AI and product space.
-
-Outside of work and side-projects, basketball is a big part of my life. I love playing in organized leagues, following the <picture><img src="./assets/badges/nba.svg" alt="NBA" height="18" align="absmiddle" /></picture>, and watching <picture><img src="./assets/badges/march-madness.svg" alt="March Madness" height="18" align="absmiddle" /></picture> every year. When I’m not on the court, I enjoy snowboarding and listening to jazz—I’m a big jazz guy (<a href="https://open.spotify.com/playlist/3YEyl1IBttZt5UsxQtKVTw?si=24528f74bbe7455f"><img src="./assets/badges/jazz-bruh.svg" alt="jazz bruh — Spotify playlist" height="18" align="absmiddle" /></a>). I’m also an avid gamer, always chasing that competitive thrill, whether it’s through shooters like <picture><img src="./assets/badges/valorant.svg" alt="Valorant" height="18" align="absmiddle" /></picture> and <picture><img src="./assets/badges/apex-legends.svg" alt="Apex Legends" height="18" align="absmiddle" /></picture>, or strategy games like <picture><img src="./assets/badges/teamfight-tactics.svg" alt="Teamfight Tactics" height="18" align="absmiddle" /></picture>.
-
-When I’m winding down, I like reading manga, manhwa, or watching anime—my favorite is <picture><img src="./assets/badges/one-piece.png" alt="One Piece" height="22" align="absmiddle" /></picture>.
-
-<br />
-
-## `02 / UPSTREAM`
+## `00 / UPSTREAM`
 
 <div align="center">
 
@@ -49,7 +39,17 @@ When I’m winding down, I like reading manga, manhwa, or watching anime—my fa
 
 </div>
 
-## `03 / TECH STACK`
+## `01 / ABOUT ME`
+
+I work across AI, data, backend systems, and product development—taking ideas from mock-ups to production-ready software. I enjoy the challenge of turning complex problems into reliable, useful products, particularly chasing the feeling of owning something I’ve shipped end to end. A current focus of mine is contributing to open sources that are leading the AI and product space.
+
+Outside of work and side-projects, basketball is a big part of my life. I love playing in organized leagues, following the <picture><img src="./assets/badges/nba.svg" alt="NBA" height="18" align="absmiddle" /></picture>, and watching <picture><img src="./assets/badges/march-madness.svg" alt="March Madness" height="18" align="absmiddle" /></picture> every year. When I’m not on the court, I enjoy snowboarding and listening to jazz—I’m a big jazz guy (<a href="https://open.spotify.com/playlist/3YEyl1IBttZt5UsxQtKVTw?si=24528f74bbe7455f"><img src="./assets/badges/jazz-bruh.svg" alt="jazz bruh — Spotify playlist" height="18" align="absmiddle" /></a>). I’m also an avid gamer, always chasing that competitive thrill, whether it’s through shooters like <picture><img src="./assets/badges/valorant.svg" alt="Valorant" height="18" align="absmiddle" /></picture> and <picture><img src="./assets/badges/apex-legends.svg" alt="Apex Legends" height="18" align="absmiddle" /></picture>, or strategy games like <picture><img src="./assets/badges/teamfight-tactics.svg" alt="Teamfight Tactics" height="18" align="absmiddle" /></picture>.
+
+When I’m winding down, I like reading manga, manhwa, or watching anime—my favorite is <picture><img src="./assets/badges/one-piece.png" alt="One Piece" height="22" align="absmiddle" /></picture>.
+
+<br />
+
+## `02 / TECH STACK`
 
 <p>
 <picture><source media="(max-width: 679px), (min-width: 768px) and (max-width: 1023px)" srcset="./assets/tech-stack/stack-languages.svg" width="100%" height="24" /><img src="./assets/tech-stack/stack-languages.svg" width="110" height="24" alt="LANGUAGES" /></picture>
@@ -105,7 +105,7 @@ When I’m winding down, I like reading manga, manhwa, or watching anime—my fa
 <picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 839px)" srcset="./assets/tech-stack/cursor.svg" width="32%" height="24" /><img src="./assets/tech-stack/cursor.svg" width="68" height="24" alt="Cursor" /></picture>
 </p>
 
-## `04 / PROJECTS`
+## `03 / PROJECTS`
 
 <table>
   <tr>
@@ -232,7 +232,7 @@ When I’m winding down, I like reading manga, manhwa, or watching anime—my fa
 
 <br />
 
-## `05 / EXPERIENCE`
+## `04 / EXPERIENCE`
 
 | Chapter | Role | Focus |
 | :--- | :--- | :--- |
@@ -245,7 +245,7 @@ When I’m winding down, I like reading manga, manhwa, or watching anime—my fa
 
 <br />
 
-## `06 / LIVE SIGNAL`
+## `05 / LIVE SIGNAL`
 
 <div align="center">
 
