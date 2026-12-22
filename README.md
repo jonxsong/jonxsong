@@ -235,11 +235,11 @@ When I’m winding down, I like reading manga, manhwa, or watching anime—my fa
 ## `04 / EXPERIENCE`
 
 <picture>
-  <source media="(max-width: 359px)" srcset="./assets/experience.svg" width="100%" height="936" />
-  <source media="(max-width: 459px)" srcset="./assets/experience.svg" width="100%" height="850" />
-  <source media="(max-width: 559px), (min-width: 768px) and (max-width: 849px)" srcset="./assets/experience.svg" width="100%" height="790" />
-  <source media="(max-width: 719px), (min-width: 768px) and (max-width: 1079px)" srcset="./assets/experience.svg" width="100%" height="636" />
-  <img src="./assets/experience.svg" width="100%" height="578" alt="
+  <source media="(max-width: 359px)" srcset="./assets/experience.svg?v=2" width="100%" height="936" />
+  <source media="(max-width: 459px)" srcset="./assets/experience.svg?v=2" width="100%" height="850" />
+  <source media="(max-width: 559px), (min-width: 768px) and (max-width: 849px)" srcset="./assets/experience.svg?v=2" width="100%" height="790" />
+  <source media="(max-width: 719px), (min-width: 768px) and (max-width: 1079px)" srcset="./assets/experience.svg?v=2" width="100%" height="636" />
+  <img src="./assets/experience.svg?v=2" width="100%" height="578" alt="
     2026 — now. GenAI Engineer · Amdocs. Production-ready AI applications at the intersection of models, data, and scalable software.
     2023 — 2026. AI Software Engineer / Data Engineer · EIS Group. Multi-agent investigation, enterprise RAG, async AI workflows, retrieval systems, and governed analytics.
     2021 — 2022. Data Scientist · Pandio. Machine-learning deployment and product / operational analytics.
