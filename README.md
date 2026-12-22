@@ -228,6 +228,21 @@ When I’m winding down, I like reading manga, manhwa, or watching anime—my fa
       <code>Rust</code> <code>HNSW</code> <code>RocksDB</code> <code>gRPC</code>
     </td>
   </tr>
+  <tr>
+    <td width="960">
+      <a href="https://frasi-jazz-studio.perkyaisle4.chatgpt.site/"><picture>
+        <source media="(prefers-reduced-motion: reduce) and (max-width: 374px)" srcset="./assets/projects/frasi.svg?motion=reduce#still" width="36" height="131" />
+        <source media="(prefers-reduced-motion: reduce) and (max-width: 550px), (prefers-reduced-motion: reduce) and (min-width: 768px) and (max-width: 839px)" srcset="./assets/projects/frasi.svg?motion=reduce#still" width="40" height="90" />
+        <source media="(prefers-reduced-motion: reduce)" srcset="./assets/projects/frasi.svg?motion=reduce#still" width="88" height="68" />
+        <source media="(max-width: 374px)" srcset="./assets/projects/frasi.svg" width="36" height="131" />
+        <source media="(max-width: 550px), (min-width: 768px) and (max-width: 839px)" srcset="./assets/projects/frasi.svg" width="40" height="90" />
+        <img align="left" src="./assets/projects/frasi.svg" width="88" height="68" alt="Frasi" />
+      </picture></a>
+      <strong>Frasi</strong> &nbsp;<a href="https://frasi-jazz-studio.perkyaisle4.chatgpt.site/">Live&nbsp;↗</a>&nbsp;·&nbsp;<a href="https://github.com/jonxsong/Frasi">Source&nbsp;↗</a><br />
+      Turn jazz solos into sheet music and loop tricky phrases.<br />
+      <code>Next.js</code> <code>FastAPI</code> <code>Basic&nbsp;Pitch</code> <code>Verovio</code>
+    </td>
+  </tr>
 </table>
 
 <br />

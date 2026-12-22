@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="still" width="88" height="68" viewBox="0 0 88 68" preserveAspectRatio="xMidYMin meet" role="img" aria-labelledby="title desc">
+  <title id="title">Frasi</title>
+  <desc id="desc">Notes rise from a golden tenor saxophone over a purple musical staff.</desc>
+  <defs>
+    <clipPath id="frame"><rect width="88" height="68" rx="6"/></clipPath>
+    <linearGradient id="night" x2="1" y2="1">
+      <stop stop-color="#171336"/><stop offset=".6" stop-color="#3d277b"/><stop offset="1" stop-color="#7852c9"/>
+    </linearGradient>
+    <linearGradient id="brass" x2=".86" y2=".5">
+      <stop stop-color="#ffb237"/><stop offset=".42" stop-color="#ffdf78"/><stop offset=".7" stop-color="#ff9b26"/><stop offset="1" stop-color="#ffda62"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .sax { transform-origin: 35px 43px; animation: swing 4s ease-in-out infinite }
+    .note { animation: phrase 2s ease-out infinite }
+    .echo { animation-delay: -1s }
+    @keyframes swing {
+      0%, 50%, 100% { transform: rotate(0) }
+      24% { transform: rotate(-4deg) }
+      74% { transform: rotate(3deg) }
+    }
+    @keyframes phrase {
+      0% { transform: translate(-3px, 8px); opacity: 0 }
+      22%, 72% { opacity: 1 }
+      100% { transform: translate(4px, -8px); opacity: 0 }
+    }
+    :root:target * { animation: none !important }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+  </style>
+  <g clip-path="url(#frame)">
+    <rect width="88" height="68" fill="url(#night)"/>
+    <g fill="none" stroke="#b4a2ff" opacity=".42">
+      <path d="M-4 30Q13 21 41 34T92 35M-4 35Q13 26 41 39T92 40M-4 40Q13 31 41 44T92 45M-4 45Q13 36 41 49T92 50M-4 50Q13 41 41 54T92 55"/>
+    </g>
+    <g class="sax">
+      <path fill="url(#brass)" d="M19 13C30 3 45 6 40 22L34 43C31 53 44 55 48 43Q51 34 48 25L72 32Q65 36 61 48C54 69 18 65 24 43L34 20C37 11 30 10 22 16Z"/>
+      <path fill="#171336" stroke="#ffc252" stroke-width="1.2" d="m11 19 10-9 4 6-12 6Z"/>
+      <path fill="none" stroke="#fff3b1" stroke-width="2" stroke-linecap="round" d="M27 10Q39 6 38 17M27 46Q25 56 37 58M57 35 54 44"/>
+      <ellipse cx="60" cy="28.5" rx="13.5" ry="4.5" transform="rotate(16 60 28.5)" fill="#a8461a" stroke="#ffe58a" stroke-width="2.5"/>
+      <g fill="#fff7d1" stroke="#a65c22" stroke-width="1">
+        <circle cx="36" cy="23" r="2.5"/><circle cx="33.5" cy="30" r="2.5"/><circle cx="31" cy="37" r="2.5"/>
+      </g>
+    </g>
+    <g fill="#fff5dc">
+      <g class="note">
+        <ellipse cx="56" cy="17" rx="3.5" ry="2.7"/>
+        <path d="M57.5 17V6l6 2v3l-4-1v7Z"/>
+      </g>
+      <g class="note echo" fill="#d8c6ff">
+        <ellipse cx="72" cy="20" rx="3" ry="2.4"/>
+        <path d="M73 20V10l5 2v3l-3-1v6Z"/>
+      </g>
+    </g>
+  </g>
+</svg>
