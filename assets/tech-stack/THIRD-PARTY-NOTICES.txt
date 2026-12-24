@@ -7,7 +7,7 @@ https://github.com/cncf/artwork/tree/main/projects/nats
 Simple Icons (CC0)
 https://github.com/simple-icons/simple-icons
 
-LobeHub Icons (Codex, Claude, Cursor, LangGraph and vLLM)
+LobeHub Icons (Codex, Claude, Grok, LangGraph and vLLM)
 https://github.com/lobehub/lobe-icons
 The icons are sized and colored to fit these badges.
 

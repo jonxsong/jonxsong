@@ -102,7 +102,7 @@ When I’m winding down, I like reading manga, manhwa, or watching anime—my fa
 <picture><source media="(max-width: 679px), (min-width: 768px) and (max-width: 1023px)" srcset="./assets/tech-stack/stack-drivers.svg" width="100%" height="24" /><img src="./assets/tech-stack/stack-drivers.svg" width="110" height="24" alt="DAILY DRIVERS" /></picture>
 <picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 839px)" srcset="./assets/tech-stack/codex.svg" width="32%" height="24" /><img src="./assets/tech-stack/codex.svg" width="66" height="24" alt="Codex" /></picture>
 <picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 839px)" srcset="./assets/tech-stack/claude.svg" width="32%" height="24" /><img src="./assets/tech-stack/claude.svg" width="70" height="24" alt="Claude" /></picture>
-<picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 839px)" srcset="./assets/tech-stack/cursor.svg" width="32%" height="24" /><img src="./assets/tech-stack/cursor.svg" width="68" height="24" alt="Cursor" /></picture>
+<picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 839px)" srcset="./assets/tech-stack/grok-build.svg" width="32%" height="24" /><img src="./assets/tech-stack/grok-build.svg" width="90" height="24" alt="Grok Build" /></picture>
 </p>
 
 ## `03 / PROJECTS`
