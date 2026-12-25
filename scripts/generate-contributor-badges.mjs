@@ -2,6 +2,7 @@ import { readFileSync, writeFileSync } from "node:fs";
 import { repositories } from "./contributors.mjs";
 
 const columns = 3;
+const badgeBase = "https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/badges";
 // The README gets narrower again when GitHub adds the profile sidebar at 768px.
 const narrow = "(max-width: 550px), (min-width: 768px) and (max-width: 850px)";
 const readme = new URL("../README.md", import.meta.url);
@@ -58,13 +59,14 @@ for (const { id } of repositories) {
 const lines = [
   "<!-- contributions:start -->",
   "<p>",
-  '<picture><img src="./assets/badges/open-source-contributions.svg" width="464" alt="Open source contributions" /></picture><br />',
+  `<picture><img src="${badgeBase}/open-source-contributions.svg" width="464" alt="Open source contributions" /></picture><br />`,
 ];
 for (const [index, repo] of repositories.entries()) {
   const { id, name, fullName = name, href } = repo;
   if (index && index % columns === 0) lines.push("<br />");
-  const src = `./assets/badges/contributor-${id}.svg`;
-  writeFileSync(new URL(src, readme), badge(repo));
+  const file = `contributor-${id}.svg`;
+  const src = `${badgeBase}/${file}`;
+  writeFileSync(new URL(`./assets/badges/${file}`, readme), badge(repo));
   lines.push(
     `<a href="${escapeXml(href)}"><picture>` +
     `<source media="${narrow}" width="32%" height="44" srcset="${src}" />` +

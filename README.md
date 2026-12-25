@@ -4,10 +4,10 @@
 
 <br />
 
-<a href="https://jonzhang.dev/"><img src="./assets/badges/portfolio.svg" height="28" alt="Portfolio" /></a>
-<a href="https://www.linkedin.com/in/jonxsong/"><img src="./assets/badges/linkedin.svg" height="28" alt="LinkedIn" /></a>
-<a href="https://github.com/jonxsong?tab=repositories"><img src="./assets/badges/projects.svg" height="28" alt="Projects" /></a>
-<a href="https://github.com/jonxsong/jonxsong/blob/main/assets/Jon_Zhang_Resume.pdf"><img src="./assets/badges/resume.svg" height="28" alt="Résumé" /></a>
+<a href="https://jonzhang.dev/"><img src="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/badges/portfolio.svg" height="28" alt="Portfolio" /></a>
+<a href="https://www.linkedin.com/in/jonxsong/"><img src="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/badges/linkedin.svg" height="28" alt="LinkedIn" /></a>
+<a href="https://github.com/jonxsong?tab=repositories"><img src="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/badges/projects.svg" height="28" alt="Projects" /></a>
+<a href="https://github.com/jonxsong/jonxsong/blob/main/assets/Jon_Zhang_Resume.pdf"><img src="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/badges/resume.svg" height="28" alt="Résumé" /></a>
 
 
 <!-- <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2800&pause=800&color=7D91B6&center=true&vCenter=true&repeat=true&width=760&height=28&lines=GenAI+Engineer+%C3%97+Full-Stack+Builder;Agentic+systems+%C3%97+enterprise+knowledge+%C3%97+product;Turning+my+ideas+into+working+software" alt="Animated introduction" /> -->
@@ -22,18 +22,18 @@
 <!-- Edit scripts/contributors.mjs and run node scripts/generate-contributor-badges.mjs -->
 <!-- contributions:start -->
 <p>
-<picture><img src="./assets/badges/open-source-contributions.svg" width="464" alt="Open source contributions" /></picture><br />
-<a href="https://github.com/openai/openai-agents-python/pull/6479/"><picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 850px)" width="32%" height="44" srcset="./assets/badges/contributor-openai-agents.svg" /><img src="./assets/badges/contributor-openai-agents.svg" width="152" height="34" alt="OpenAI Agents SDK" /></picture></a>
-<a href="https://github.com/NVIDIA/NemoClaw/pull/15144"><picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 850px)" width="32%" height="44" srcset="./assets/badges/contributor-nvidia-nemoclaw.svg" /><img src="./assets/badges/contributor-nvidia-nemoclaw.svg" width="152" height="34" alt="NVIDIA NemoClaw" /></picture></a>
-<a href="https://github.com/meta/astryx/pulls?q=is%3Apr+is%3Amerged+author%3Ajonxsong"><picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 850px)" width="32%" height="44" srcset="./assets/badges/contributor-meta-astryx.svg" /><img src="./assets/badges/contributor-meta-astryx.svg" width="152" height="34" alt="Meta Astryx" /></picture></a>
+<picture><img src="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/badges/open-source-contributions.svg" width="464" alt="Open source contributions" /></picture><br />
+<a href="https://github.com/openai/openai-agents-python/pull/6479/"><picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 850px)" width="32%" height="44" srcset="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/badges/contributor-openai-agents.svg" /><img src="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/badges/contributor-openai-agents.svg" width="152" height="34" alt="OpenAI Agents SDK" /></picture></a>
+<a href="https://github.com/NVIDIA/NemoClaw/pull/15144"><picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 850px)" width="32%" height="44" srcset="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/badges/contributor-nvidia-nemoclaw.svg" /><img src="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/badges/contributor-nvidia-nemoclaw.svg" width="152" height="34" alt="NVIDIA NemoClaw" /></picture></a>
+<a href="https://github.com/meta/astryx/pulls?q=is%3Apr+is%3Amerged+author%3Ajonxsong"><picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 850px)" width="32%" height="44" srcset="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/badges/contributor-meta-astryx.svg" /><img src="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/badges/contributor-meta-astryx.svg" width="152" height="34" alt="Meta Astryx" /></picture></a>
 <br />
-<a href="https://github.com/microsoft/Huabu/pulls?q=is%3Apr+is%3Amerged+author%3Ajonxsong"><picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 850px)" width="32%" height="44" srcset="./assets/badges/contributor-microsoft-huabu.svg" /><img src="./assets/badges/contributor-microsoft-huabu.svg" width="152" height="34" alt="Microsoft Huabu" /></picture></a>
-<a href="https://github.com/modelcontextprotocol/rust-sdk/pulls?q=is%3Apr+is%3Amerged+author%3Ajonxsong"><picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 850px)" width="32%" height="44" srcset="./assets/badges/contributor-mcp-rust-sdk.svg" /><img src="./assets/badges/contributor-mcp-rust-sdk.svg" width="152" height="34" alt="MCP Rust SDK" /></picture></a>
-<a href="https://github.com/rustdesk/rustdesk/pulls?q=is%3Apr+is%3Amerged+author%3Ajonxsong"><picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 850px)" width="32%" height="44" srcset="./assets/badges/contributor-rustdesk.svg" /><img src="./assets/badges/contributor-rustdesk.svg" width="152" height="34" alt="RustDesk" /></picture></a>
+<a href="https://github.com/microsoft/Huabu/pulls?q=is%3Apr+is%3Amerged+author%3Ajonxsong"><picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 850px)" width="32%" height="44" srcset="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/badges/contributor-microsoft-huabu.svg" /><img src="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/badges/contributor-microsoft-huabu.svg" width="152" height="34" alt="Microsoft Huabu" /></picture></a>
+<a href="https://github.com/modelcontextprotocol/rust-sdk/pulls?q=is%3Apr+is%3Amerged+author%3Ajonxsong"><picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 850px)" width="32%" height="44" srcset="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/badges/contributor-mcp-rust-sdk.svg" /><img src="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/badges/contributor-mcp-rust-sdk.svg" width="152" height="34" alt="MCP Rust SDK" /></picture></a>
+<a href="https://github.com/rustdesk/rustdesk/pulls?q=is%3Apr+is%3Amerged+author%3Ajonxsong"><picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 850px)" width="32%" height="44" srcset="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/badges/contributor-rustdesk.svg" /><img src="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/badges/contributor-rustdesk.svg" width="152" height="34" alt="RustDesk" /></picture></a>
 <br />
-<a href="https://github.com/openapi/contributors"><picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 850px)" width="32%" height="44" srcset="./assets/badges/contributor-openapi.svg" /><img src="./assets/badges/contributor-openapi.svg" width="152" height="34" alt="Openapi®" /></picture></a>
-<a href="https://github.com/desplega-ai/agent-swarm/pulls?q=is%3Apr+is%3Amerged+author%3Ajonxsong"><picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 850px)" width="32%" height="44" srcset="./assets/badges/contributor-agent-swarm.svg" /><img src="./assets/badges/contributor-agent-swarm.svg" width="152" height="34" alt="Agent Swarm" /></picture></a>
-<a href="https://github.com/cheaper-inference/OmniRoute/pull/21140"><picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 850px)" width="32%" height="44" srcset="./assets/badges/contributor-omniroute.svg" /><img src="./assets/badges/contributor-omniroute.svg" width="152" height="34" alt="OmniRoute" /></picture></a>
+<a href="https://github.com/openapi/contributors"><picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 850px)" width="32%" height="44" srcset="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/badges/contributor-openapi.svg" /><img src="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/badges/contributor-openapi.svg" width="152" height="34" alt="Openapi®" /></picture></a>
+<a href="https://github.com/desplega-ai/agent-swarm/pulls?q=is%3Apr+is%3Amerged+author%3Ajonxsong"><picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 850px)" width="32%" height="44" srcset="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/badges/contributor-agent-swarm.svg" /><img src="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/badges/contributor-agent-swarm.svg" width="152" height="34" alt="Agent Swarm" /></picture></a>
+<a href="https://github.com/cheaper-inference/OmniRoute/pull/21140"><picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 850px)" width="32%" height="44" srcset="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/badges/contributor-omniroute.svg" /><img src="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/badges/contributor-omniroute.svg" width="152" height="34" alt="OmniRoute" /></picture></a>
 </p>
 <!-- contributions:end -->
 
@@ -43,80 +43,82 @@
 
 I work across AI, data, backend systems, and product development—taking ideas from mock-ups to production-ready software. I enjoy the challenge of turning complex problems into reliable, useful products, particularly chasing the feeling of owning something I’ve shipped end to end. A current focus of mine is contributing to open sources that are leading the AI and product space.
 
-Outside of work and side-projects, basketball is a big part of my life. I love playing in organized leagues, following the <picture><img src="./assets/badges/nba.svg" alt="NBA" height="18" align="absmiddle" /></picture>, and watching <picture><img src="./assets/badges/march-madness.svg" alt="March Madness" height="18" align="absmiddle" /></picture> every year. When I’m not on the court, I enjoy snowboarding and listening to jazz—I’m a big jazz guy (<a href="https://open.spotify.com/playlist/3YEyl1IBttZt5UsxQtKVTw?si=24528f74bbe7455f"><img src="./assets/badges/jazz-bruh.svg" alt="jazz bruh — Spotify playlist" height="18" align="absmiddle" /></a>). I’m also an avid gamer, always chasing that competitive thrill, whether it’s through shooters like <picture><img src="./assets/badges/valorant.svg" alt="Valorant" height="18" align="absmiddle" /></picture> and <picture><img src="./assets/badges/apex-legends.svg" alt="Apex Legends" height="18" align="absmiddle" /></picture>, or strategy games like <picture><img src="./assets/badges/teamfight-tactics.svg" alt="Teamfight Tactics" height="18" align="absmiddle" /></picture>.
+Outside of work and side-projects, basketball is a big part of my life. I love playing in organized leagues, following the <picture><img src="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/badges/nba.svg" alt="NBA" height="18" align="absmiddle" /></picture>, and watching <picture><img src="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/badges/march-madness.svg" alt="March Madness" height="18" align="absmiddle" /></picture> every year. When I’m not on the court, I enjoy snowboarding and listening to jazz—I’m a big jazz guy (<a href="https://open.spotify.com/playlist/3YEyl1IBttZt5UsxQtKVTw?si=24528f74bbe7455f"><img src="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/badges/jazz-bruh.svg" alt="jazz bruh — Spotify playlist" height="18" align="absmiddle" /></a>). I’m also an avid gamer, always chasing that competitive thrill, whether it’s through shooters like <picture><img src="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/badges/valorant.svg" alt="Valorant" height="18" align="absmiddle" /></picture> and <picture><img src="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/badges/apex-legends.svg" alt="Apex Legends" height="18" align="absmiddle" /></picture>, or strategy games like <picture><img src="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/badges/teamfight-tactics.svg" alt="Teamfight Tactics" height="18" align="absmiddle" /></picture>.
 
-When I’m winding down, I like reading manga, manhwa, or watching anime—my favorite is <picture><img src="./assets/badges/one-piece.png" alt="One Piece" height="22" align="absmiddle" /></picture>.
+When I’m winding down, I like reading manga, manhwa, or watching anime—my favorite is <picture><img src="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/badges/one-piece.png" alt="One Piece" height="22" align="absmiddle" /></picture>.
 
 <br />
 
 ## `02 / TECH STACK`
 
 <p>
-<picture><source media="(max-width: 679px), (min-width: 768px) and (max-width: 1023px)" srcset="./assets/tech-stack/stack-languages.svg" width="100%" height="24" /><img src="./assets/tech-stack/stack-languages.svg" width="110" height="24" alt="LANGUAGES" /></picture>
-<picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 839px)" srcset="./assets/tech-stack/python.svg" width="31%" height="24" /><img src="./assets/tech-stack/python.svg" width="70" height="24" alt="Python" /></picture>
-<picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 839px)" srcset="./assets/tech-stack/typescript.svg" width="40%" height="24" /><img src="./assets/tech-stack/typescript.svg" width="91" height="24" alt="TypeScript" /></picture>
-<picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 839px)" srcset="./assets/tech-stack/sql.svg" width="25%" height="24" /><img src="./assets/tech-stack/sql.svg" width="54" height="24" alt="SQL" /></picture>
-<picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 839px)" srcset="./assets/tech-stack/go.svg" width="49%" height="24" /><img src="./assets/tech-stack/go.svg" width="46" height="24" alt="Go" /></picture>
-<picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 839px)" srcset="./assets/tech-stack/rust.svg" width="49%" height="24" /><img src="./assets/tech-stack/rust.svg" width="56" height="24" alt="Rust" /></picture>
+<picture><source media="(max-width: 679px), (min-width: 768px) and (max-width: 1023px)" srcset="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/tech-stack/stack-languages.svg" width="100%" height="24" /><img src="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/tech-stack/stack-languages.svg" width="110" height="24" alt="LANGUAGES" /></picture>
+<picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 839px)" srcset="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/tech-stack/python.svg" width="31%" height="24" /><img src="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/tech-stack/python.svg" width="70" height="24" alt="Python" /></picture>
+<picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 839px)" srcset="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/tech-stack/typescript.svg" width="40%" height="24" /><img src="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/tech-stack/typescript.svg" width="91" height="24" alt="TypeScript" /></picture>
+<picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 839px)" srcset="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/tech-stack/sql.svg" width="25%" height="24" /><img src="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/tech-stack/sql.svg" width="54" height="24" alt="SQL" /></picture>
+<picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 839px)" srcset="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/tech-stack/go.svg" width="49%" height="24" /><img src="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/tech-stack/go.svg" width="46" height="24" alt="Go" /></picture>
+<picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 839px)" srcset="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/tech-stack/rust.svg" width="49%" height="24" /><img src="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/tech-stack/rust.svg" width="56" height="24" alt="Rust" /></picture>
 <br />
-<picture><source media="(max-width: 679px), (min-width: 768px) and (max-width: 1023px)" srcset="./assets/tech-stack/stack-ai.svg" width="100%" height="24" /><img src="./assets/tech-stack/stack-ai.svg" width="110" height="24" alt="AI &amp; AGENTS" /></picture>
-<picture><source media="(max-width: 595px), (min-width: 768px) and (max-width: 885px)" srcset="./assets/tech-stack/openai-agents-sdk.svg" width="50%" height="24" /><source media="(max-width: 1059px)" srcset="./assets/tech-stack/openai-agents-sdk.svg" width="129" height="24" /><img src="./assets/tech-stack/openai-agents-sdk.svg" width="146" height="24" alt="OpenAI Agents SDK" /></picture>
-<picture><source media="(max-width: 595px), (min-width: 768px) and (max-width: 885px)" srcset="./assets/tech-stack/claude-agent-sdk.svg" width="48%" height="24" /><source media="(max-width: 1059px)" srcset="./assets/tech-stack/claude-agent-sdk.svg" width="121" height="24" /><img src="./assets/tech-stack/claude-agent-sdk.svg" width="136" height="24" alt="Claude Agent SDK" /></picture>
-<picture><source media="(max-width: 595px), (min-width: 768px) and (max-width: 885px)" srcset="./assets/tech-stack/langgraph.svg" width="40%" height="24" /><img src="./assets/tech-stack/langgraph.svg" width="93" height="24" alt="LangGraph" /></picture>
-<picture><source media="(max-width: 595px), (min-width: 768px) and (max-width: 885px)" srcset="./assets/tech-stack/mcp.svg" width="27%" height="24" /><img src="./assets/tech-stack/mcp.svg" width="55" height="24" alt="MCP" /></picture>
-<picture><source media="(max-width: 595px), (min-width: 768px) and (max-width: 885px)" srcset="./assets/tech-stack/vllm.svg" width="29%" height="24" /><img src="./assets/tech-stack/vllm.svg" width="60" height="24" alt="vLLM" /></picture>
+<picture><source media="(max-width: 679px), (min-width: 768px) and (max-width: 1023px)" srcset="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/tech-stack/stack-ai.svg" width="100%" height="24" /><img src="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/tech-stack/stack-ai.svg" width="110" height="24" alt="AI &amp; AGENTS" /></picture>
+<picture><source media="(max-width: 595px), (min-width: 768px) and (max-width: 885px)" srcset="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/tech-stack/openai-agents-sdk.svg" width="50%" height="24" /><source media="(max-width: 1059px)" srcset="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/tech-stack/openai-agents-sdk.svg" width="129" height="24" /><img src="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/tech-stack/openai-agents-sdk.svg" width="146" height="24" alt="OpenAI Agents SDK" /></picture>
+<picture><source media="(max-width: 595px), (min-width: 768px) and (max-width: 885px)" srcset="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/tech-stack/claude-agent-sdk.svg" width="48%" height="24" /><source media="(max-width: 1059px)" srcset="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/tech-stack/claude-agent-sdk.svg" width="121" height="24" /><img src="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/tech-stack/claude-agent-sdk.svg" width="136" height="24" alt="Claude Agent SDK" /></picture>
+<picture><source media="(max-width: 595px), (min-width: 768px) and (max-width: 885px)" srcset="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/tech-stack/langgraph.svg" width="40%" height="24" /><img src="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/tech-stack/langgraph.svg" width="93" height="24" alt="LangGraph" /></picture>
+<picture><source media="(max-width: 595px), (min-width: 768px) and (max-width: 885px)" srcset="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/tech-stack/mcp.svg" width="27%" height="24" /><img src="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/tech-stack/mcp.svg" width="55" height="24" alt="MCP" /></picture>
+<picture><source media="(max-width: 595px), (min-width: 768px) and (max-width: 885px)" srcset="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/tech-stack/vllm.svg" width="29%" height="24" /><img src="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/tech-stack/vllm.svg" width="60" height="24" alt="vLLM" /></picture>
 <br />
-<picture><source media="(max-width: 679px), (min-width: 768px) and (max-width: 1023px)" srcset="./assets/tech-stack/stack-frontend.svg" width="100%" height="24" /><img src="./assets/tech-stack/stack-frontend.svg" width="110" height="24" alt="FRONTEND" /></picture>
-<picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 839px)" srcset="./assets/tech-stack/react.svg" width="49%" height="24" /><img src="./assets/tech-stack/react.svg" width="63" height="24" alt="React" /></picture>
-<picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 839px)" srcset="./assets/tech-stack/nextjs.svg" width="49%" height="24" /><img src="./assets/tech-stack/nextjs.svg" width="71" height="24" alt="Next.js" /></picture>
-<picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 839px)" srcset="./assets/tech-stack/react-native.svg" width="49%" height="24" /><img src="./assets/tech-stack/react-native.svg" width="103" height="24" alt="React Native" /></picture>
-<picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 839px)" srcset="./assets/tech-stack/electron.svg" width="49%" height="24" /><img src="./assets/tech-stack/electron.svg" width="77" height="24" alt="Electron" /></picture>
+<picture><source media="(max-width: 679px), (min-width: 768px) and (max-width: 1023px)" srcset="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/tech-stack/stack-frontend.svg" width="100%" height="24" /><img src="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/tech-stack/stack-frontend.svg" width="110" height="24" alt="FRONTEND" /></picture>
+<picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 839px)" srcset="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/tech-stack/react.svg" width="49%" height="24" /><img src="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/tech-stack/react.svg" width="63" height="24" alt="React" /></picture>
+<picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 839px)" srcset="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/tech-stack/nextjs.svg" width="49%" height="24" /><img src="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/tech-stack/nextjs.svg" width="71" height="24" alt="Next.js" /></picture>
+<picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 839px)" srcset="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/tech-stack/react-native.svg" width="49%" height="24" /><img src="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/tech-stack/react-native.svg" width="103" height="24" alt="React Native" /></picture>
+<picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 839px)" srcset="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/tech-stack/electron.svg" width="49%" height="24" /><img src="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/tech-stack/electron.svg" width="77" height="24" alt="Electron" /></picture>
 <br />
-<picture><source media="(max-width: 679px), (min-width: 768px) and (max-width: 1023px)" srcset="./assets/tech-stack/stack-backbone.svg" width="100%" height="24" /><img src="./assets/tech-stack/stack-backbone.svg" width="110" height="24" alt="BACKBONE" /></picture>
-<picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 839px)" srcset="./assets/tech-stack/fastapi.svg" width="32%" height="24" /><img src="./assets/tech-stack/fastapi.svg" width="73" height="24" alt="FastAPI" /></picture>
-<picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 839px)" srcset="./assets/tech-stack/gin.svg" width="32%" height="24" /><img src="./assets/tech-stack/gin.svg" width="51" height="24" alt="Gin" /></picture>
-<picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 839px)" srcset="./assets/tech-stack/nodejs.svg" width="32%" height="24" /><img src="./assets/tech-stack/nodejs.svg" width="74" height="24" alt="Node.js" /></picture>
-<picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 839px)" srcset="./assets/tech-stack/tokio.svg" width="32%" height="24" /><img src="./assets/tech-stack/tokio.svg" width="61" height="24" alt="Tokio" /></picture>
-<picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 839px)" srcset="./assets/tech-stack/grpc.svg" width="32%" height="24" /><img src="./assets/tech-stack/grpc.svg" width="61" height="24" alt="gRPC" /></picture>
-<picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 839px)" srcset="./assets/tech-stack/nats.svg" width="32%" height="24" /><img src="./assets/tech-stack/nats.svg" width="61" height="24" alt="NATS" /></picture>
+<picture><source media="(max-width: 679px), (min-width: 768px) and (max-width: 1023px)" srcset="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/tech-stack/stack-backbone.svg" width="100%" height="24" /><img src="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/tech-stack/stack-backbone.svg" width="110" height="24" alt="BACKBONE" /></picture>
+<picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 839px)" srcset="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/tech-stack/fastapi.svg" width="32%" height="24" /><img src="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/tech-stack/fastapi.svg" width="73" height="24" alt="FastAPI" /></picture>
+<picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 839px)" srcset="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/tech-stack/gin.svg" width="32%" height="24" /><img src="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/tech-stack/gin.svg" width="51" height="24" alt="Gin" /></picture>
+<picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 839px)" srcset="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/tech-stack/nodejs.svg" width="32%" height="24" /><img src="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/tech-stack/nodejs.svg" width="74" height="24" alt="Node.js" /></picture>
+<picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 839px)" srcset="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/tech-stack/tokio.svg" width="32%" height="24" /><img src="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/tech-stack/tokio.svg" width="61" height="24" alt="Tokio" /></picture>
+<picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 839px)" srcset="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/tech-stack/grpc.svg" width="32%" height="24" /><img src="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/tech-stack/grpc.svg" width="61" height="24" alt="gRPC" /></picture>
+<picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 839px)" srcset="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/tech-stack/nats.svg" width="32%" height="24" /><img src="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/tech-stack/nats.svg" width="61" height="24" alt="NATS" /></picture>
 <br />
-<picture><source media="(max-width: 679px), (min-width: 768px) and (max-width: 1023px)" srcset="./assets/tech-stack/stack-data.svg" width="100%" height="24" /><img src="./assets/tech-stack/stack-data.svg" width="110" height="24" alt="DATA" /></picture>
-<picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 839px)" srcset="./assets/tech-stack/postgresql.svg" width="49%" height="24" /><img src="./assets/tech-stack/postgresql.svg" width="97" height="24" alt="PostgreSQL" /></picture>
-<picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 839px)" srcset="./assets/tech-stack/redis.svg" width="49%" height="24" /><img src="./assets/tech-stack/redis.svg" width="63" height="24" alt="Redis" /></picture>
-<picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 839px)" srcset="./assets/tech-stack/snowflake.svg" width="38%" height="24" /><img src="./assets/tech-stack/snowflake.svg" width="89" height="24" alt="Snowflake" /></picture>
-<picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 839px)" srcset="./assets/tech-stack/fivetran.svg" width="33%" height="24" /><img src="./assets/tech-stack/fivetran.svg" width="77" height="24" alt="Fivetran" /></picture>
-<picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 839px)" srcset="./assets/tech-stack/dbt.svg" width="25%" height="24" /><img src="./assets/tech-stack/dbt.svg" width="49" height="24" alt="dbt" /></picture>
+<picture><source media="(max-width: 679px), (min-width: 768px) and (max-width: 1023px)" srcset="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/tech-stack/stack-data.svg" width="100%" height="24" /><img src="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/tech-stack/stack-data.svg" width="110" height="24" alt="DATA" /></picture>
+<picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 839px)" srcset="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/tech-stack/postgresql.svg" width="49%" height="24" /><img src="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/tech-stack/postgresql.svg" width="97" height="24" alt="PostgreSQL" /></picture>
+<picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 839px)" srcset="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/tech-stack/redis.svg" width="49%" height="24" /><img src="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/tech-stack/redis.svg" width="63" height="24" alt="Redis" /></picture>
+<picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 839px)" srcset="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/tech-stack/snowflake.svg" width="38%" height="24" /><img src="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/tech-stack/snowflake.svg" width="89" height="24" alt="Snowflake" /></picture>
+<picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 839px)" srcset="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/tech-stack/fivetran.svg" width="33%" height="24" /><img src="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/tech-stack/fivetran.svg" width="77" height="24" alt="Fivetran" /></picture>
+<picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 839px)" srcset="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/tech-stack/dbt.svg" width="25%" height="24" /><img src="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/tech-stack/dbt.svg" width="49" height="24" alt="dbt" /></picture>
 <br />
-<picture><source media="(max-width: 679px), (min-width: 768px) and (max-width: 1023px)" srcset="./assets/tech-stack/stack-cloud.svg" width="100%" height="24" /><img src="./assets/tech-stack/stack-cloud.svg" width="110" height="24" alt="CLOUD &amp; CI" /></picture>
-<picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 839px)" srcset="./assets/tech-stack/aws.svg" width="23%" height="24" /><img src="./assets/tech-stack/aws.svg" width="57" height="24" alt="AWS" /></picture>
-<picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 839px)" srcset="./assets/tech-stack/azure.svg" width="30%" height="24" /><img src="./assets/tech-stack/azure.svg" width="63" height="24" alt="Azure" /></picture>
-<picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 839px)" srcset="./assets/tech-stack/cloudflare.svg" width="43%" height="24" /><img src="./assets/tech-stack/cloudflare.svg" width="89" height="24" alt="Cloudflare" /></picture>
-<picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 839px)" srcset="./assets/tech-stack/docker.svg" width="49%" height="24" /><img src="./assets/tech-stack/docker.svg" width="71" height="24" alt="Docker" /></picture>
-<picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 839px)" srcset="./assets/tech-stack/github-actions.svg" width="49%" height="24" /><img src="./assets/tech-stack/github-actions.svg" width="116" height="24" alt="GitHub Actions" /></picture>
+<picture><source media="(max-width: 679px), (min-width: 768px) and (max-width: 1023px)" srcset="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/tech-stack/stack-cloud.svg" width="100%" height="24" /><img src="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/tech-stack/stack-cloud.svg" width="110" height="24" alt="CLOUD &amp; CI" /></picture>
+<picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 839px)" srcset="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/tech-stack/aws.svg" width="23%" height="24" /><img src="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/tech-stack/aws.svg" width="57" height="24" alt="AWS" /></picture>
+<picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 839px)" srcset="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/tech-stack/azure.svg" width="30%" height="24" /><img src="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/tech-stack/azure.svg" width="63" height="24" alt="Azure" /></picture>
+<picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 839px)" srcset="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/tech-stack/cloudflare.svg" width="43%" height="24" /><img src="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/tech-stack/cloudflare.svg" width="89" height="24" alt="Cloudflare" /></picture>
+<picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 839px)" srcset="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/tech-stack/docker.svg" width="49%" height="24" /><img src="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/tech-stack/docker.svg" width="71" height="24" alt="Docker" /></picture>
+<picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 839px)" srcset="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/tech-stack/github-actions.svg" width="49%" height="24" /><img src="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/tech-stack/github-actions.svg" width="116" height="24" alt="GitHub Actions" /></picture>
 <br />
-<picture><source media="(max-width: 679px), (min-width: 768px) and (max-width: 1023px)" srcset="./assets/tech-stack/stack-tests.svg" width="100%" height="24" /><img src="./assets/tech-stack/stack-tests.svg" width="110" height="24" alt="TESTS &amp; EVALS" /></picture>
-<picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 839px)" srcset="./assets/tech-stack/langfuse.svg" width="35%" height="24" /><img src="./assets/tech-stack/langfuse.svg" width="83" height="24" alt="Langfuse" /></picture>
-<picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 839px)" srcset="./assets/tech-stack/ragas.svg" width="33%" height="24" /><img src="./assets/tech-stack/ragas.svg" width="71" height="24" alt="RAGAS" /></picture>
-<picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 839px)" srcset="./assets/tech-stack/pytest.svg" width="28%" height="24" /><img src="./assets/tech-stack/pytest.svg" width="66" height="24" alt="pytest" /></picture>
+<picture><source media="(max-width: 679px), (min-width: 768px) and (max-width: 1023px)" srcset="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/tech-stack/stack-tests.svg" width="100%" height="24" /><img src="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/tech-stack/stack-tests.svg" width="110" height="24" alt="TESTS &amp; EVALS" /></picture>
+<picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 839px)" srcset="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/tech-stack/langfuse.svg" width="35%" height="24" /><img src="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/tech-stack/langfuse.svg" width="83" height="24" alt="Langfuse" /></picture>
+<picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 839px)" srcset="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/tech-stack/ragas.svg" width="33%" height="24" /><img src="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/tech-stack/ragas.svg" width="71" height="24" alt="RAGAS" /></picture>
+<picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 839px)" srcset="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/tech-stack/pytest.svg" width="28%" height="24" /><img src="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/tech-stack/pytest.svg" width="66" height="24" alt="pytest" /></picture>
 <br />
-<picture><source media="(max-width: 679px), (min-width: 768px) and (max-width: 1023px)" srcset="./assets/tech-stack/stack-drivers.svg" width="100%" height="24" /><img src="./assets/tech-stack/stack-drivers.svg" width="110" height="24" alt="DAILY DRIVERS" /></picture>
-<picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 839px)" srcset="./assets/tech-stack/codex.svg" width="32%" height="24" /><img src="./assets/tech-stack/codex.svg" width="66" height="24" alt="Codex" /></picture>
-<picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 839px)" srcset="./assets/tech-stack/claude.svg" width="32%" height="24" /><img src="./assets/tech-stack/claude.svg" width="70" height="24" alt="Claude" /></picture>
-<picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 839px)" srcset="./assets/tech-stack/grok-build.svg" width="32%" height="24" /><img src="./assets/tech-stack/grok-build.svg" width="90" height="24" alt="Grok Build" /></picture>
+<picture><source media="(max-width: 679px), (min-width: 768px) and (max-width: 1023px)" srcset="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/tech-stack/stack-drivers.svg" width="100%" height="24" /><img src="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/tech-stack/stack-drivers.svg" width="110" height="24" alt="DAILY DRIVERS" /></picture>
+<picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 839px)" srcset="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/tech-stack/codex.svg" width="32%" height="24" /><img src="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/tech-stack/codex.svg" width="66" height="24" alt="Codex" /></picture>
+<picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 839px)" srcset="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/tech-stack/claude.svg" width="32%" height="24" /><img src="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/tech-stack/claude.svg" width="70" height="24" alt="Claude" /></picture>
+<picture><source media="(max-width: 550px), (min-width: 768px) and (max-width: 839px)" srcset="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/tech-stack/grok-build.svg" width="32%" height="24" /><img src="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/tech-stack/grok-build.svg" width="90" height="24" alt="Grok Build" /></picture>
 </p>
 
 ## `03 / PROJECTS`
+
+<!-- After editing project thumbnails, run node scripts/generate-project-stills.mjs for reduced motion. -->
 
 <table>
   <tr>
     <td width="960">
       <a href="https://omnigaze.jonzhang.dev/"><picture>
-        <source media="(prefers-reduced-motion: reduce) and (max-width: 374px)" srcset="./assets/projects/omnigaze.svg?v=2#still" width="36" height="131" />
-        <source media="(prefers-reduced-motion: reduce) and (max-width: 550px), (prefers-reduced-motion: reduce) and (min-width: 768px) and (max-width: 839px)" srcset="./assets/projects/omnigaze.svg?v=2#still" width="40" height="90" />
-        <source media="(prefers-reduced-motion: reduce)" srcset="./assets/projects/omnigaze.svg?v=2#still" width="88" height="68" />
-        <source media="(max-width: 374px)" srcset="./assets/projects/omnigaze.svg?v=2" width="36" height="131" />
-        <source media="(max-width: 550px), (min-width: 768px) and (max-width: 839px)" srcset="./assets/projects/omnigaze.svg?v=2" width="40" height="90" />
-        <img align="left" src="./assets/projects/omnigaze.svg?v=2" width="88" height="68" alt="Omnigaze" />
+        <source media="(prefers-reduced-motion: reduce) and (max-width: 374px)" srcset="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/projects/still/omnigaze.svg" width="36" height="131" />
+        <source media="(prefers-reduced-motion: reduce) and (max-width: 550px), (prefers-reduced-motion: reduce) and (min-width: 768px) and (max-width: 839px)" srcset="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/projects/still/omnigaze.svg" width="40" height="90" />
+        <source media="(prefers-reduced-motion: reduce)" srcset="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/projects/still/omnigaze.svg" width="88" height="68" />
+        <source media="(max-width: 374px)" srcset="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/projects/omnigaze.svg?v=2" width="36" height="131" />
+        <source media="(max-width: 550px), (min-width: 768px) and (max-width: 839px)" srcset="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/projects/omnigaze.svg?v=2" width="40" height="90" />
+        <img align="left" src="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/projects/omnigaze.svg?v=2" width="88" height="68" alt="Omnigaze" />
       </picture></a>
       <strong>Omnigaze</strong> &nbsp;<a href="https://omnigaze.jonzhang.dev/">Live&nbsp;↗</a>&nbsp;·&nbsp;<a href="https://github.com/jonxsong/Omnigaze">Source&nbsp;↗</a><br />
       See what moved your stocks and trace each claim to its source.<br />
@@ -126,12 +128,12 @@ When I’m winding down, I like reading manga, manhwa, or watching anime—my fa
   <tr>
     <td width="960">
       <a href="https://afterglow.jonzhang.dev/"><picture>
-        <source media="(prefers-reduced-motion: reduce) and (max-width: 374px)" srcset="./assets/projects/afterglow.svg?v=2#still" width="36" height="131" />
-        <source media="(prefers-reduced-motion: reduce) and (max-width: 550px), (prefers-reduced-motion: reduce) and (min-width: 768px) and (max-width: 839px)" srcset="./assets/projects/afterglow.svg?v=2#still" width="40" height="90" />
-        <source media="(prefers-reduced-motion: reduce)" srcset="./assets/projects/afterglow.svg?v=2#still" width="88" height="68" />
-        <source media="(max-width: 374px)" srcset="./assets/projects/afterglow.svg?v=2" width="36" height="131" />
-        <source media="(max-width: 550px), (min-width: 768px) and (max-width: 839px)" srcset="./assets/projects/afterglow.svg?v=2" width="40" height="90" />
-        <img align="left" src="./assets/projects/afterglow.svg?v=2" width="88" height="68" alt="Afterglow" />
+        <source media="(prefers-reduced-motion: reduce) and (max-width: 374px)" srcset="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/projects/still/afterglow.svg" width="36" height="131" />
+        <source media="(prefers-reduced-motion: reduce) and (max-width: 550px), (prefers-reduced-motion: reduce) and (min-width: 768px) and (max-width: 839px)" srcset="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/projects/still/afterglow.svg" width="40" height="90" />
+        <source media="(prefers-reduced-motion: reduce)" srcset="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/projects/still/afterglow.svg" width="88" height="68" />
+        <source media="(max-width: 374px)" srcset="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/projects/afterglow.svg?v=2" width="36" height="131" />
+        <source media="(max-width: 550px), (min-width: 768px) and (max-width: 839px)" srcset="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/projects/afterglow.svg?v=2" width="40" height="90" />
+        <img align="left" src="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/projects/afterglow.svg?v=2" width="88" height="68" alt="Afterglow" />
       </picture></a>
       <strong>Afterglow</strong> &nbsp;<a href="https://afterglow.jonzhang.dev/">Live&nbsp;↗</a>&nbsp;·&nbsp;<a href="https://github.com/jonxsong/afterglow">Source&nbsp;↗</a><br />
       Forecast sunset colors and find the best time to watch.<br />
@@ -141,12 +143,12 @@ When I’m winding down, I like reading manga, manhwa, or watching anime—my fa
   <tr>
     <td width="960">
       <a href="https://orbit.jonzhang.dev/"><picture>
-        <source media="(prefers-reduced-motion: reduce) and (max-width: 374px)" srcset="./assets/projects/orbit.svg?v=2#still" width="36" height="131" />
-        <source media="(prefers-reduced-motion: reduce) and (max-width: 550px), (prefers-reduced-motion: reduce) and (min-width: 768px) and (max-width: 839px)" srcset="./assets/projects/orbit.svg?v=2#still" width="40" height="90" />
-        <source media="(prefers-reduced-motion: reduce)" srcset="./assets/projects/orbit.svg?v=2#still" width="88" height="68" />
-        <source media="(max-width: 374px)" srcset="./assets/projects/orbit.svg?v=2" width="36" height="131" />
-        <source media="(max-width: 550px), (min-width: 768px) and (max-width: 839px)" srcset="./assets/projects/orbit.svg?v=2" width="40" height="90" />
-        <img align="left" src="./assets/projects/orbit.svg?v=2" width="88" height="68" alt="Orbit" />
+        <source media="(prefers-reduced-motion: reduce) and (max-width: 374px)" srcset="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/projects/still/orbit.svg" width="36" height="131" />
+        <source media="(prefers-reduced-motion: reduce) and (max-width: 550px), (prefers-reduced-motion: reduce) and (min-width: 768px) and (max-width: 839px)" srcset="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/projects/still/orbit.svg" width="40" height="90" />
+        <source media="(prefers-reduced-motion: reduce)" srcset="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/projects/still/orbit.svg" width="88" height="68" />
+        <source media="(max-width: 374px)" srcset="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/projects/orbit.svg?v=2" width="36" height="131" />
+        <source media="(max-width: 550px), (min-width: 768px) and (max-width: 839px)" srcset="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/projects/orbit.svg?v=2" width="40" height="90" />
+        <img align="left" src="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/projects/orbit.svg?v=2" width="88" height="68" alt="Orbit" />
       </picture></a>
       <strong>Orbit</strong> &nbsp;<a href="https://orbit.jonzhang.dev/">Live&nbsp;↗</a>&nbsp;·&nbsp;<a href="https://github.com/jonxsong/orbit">Source&nbsp;↗</a><br />
       Track goals, habits, and journal entries offline on iPhone.<br />
@@ -156,12 +158,12 @@ When I’m winding down, I like reading manga, manhwa, or watching anime—my fa
   <tr>
     <td width="960">
       <a href="https://courtvision.jonzhang.dev/"><picture>
-        <source media="(prefers-reduced-motion: reduce) and (max-width: 374px)" srcset="./assets/projects/courtvision.svg?v=2#still" width="36" height="131" />
-        <source media="(prefers-reduced-motion: reduce) and (max-width: 550px), (prefers-reduced-motion: reduce) and (min-width: 768px) and (max-width: 839px)" srcset="./assets/projects/courtvision.svg?v=2#still" width="40" height="90" />
-        <source media="(prefers-reduced-motion: reduce)" srcset="./assets/projects/courtvision.svg?v=2#still" width="88" height="68" />
-        <source media="(max-width: 374px)" srcset="./assets/projects/courtvision.svg?v=2" width="36" height="131" />
-        <source media="(max-width: 550px), (min-width: 768px) and (max-width: 839px)" srcset="./assets/projects/courtvision.svg?v=2" width="40" height="90" />
-        <img align="left" src="./assets/projects/courtvision.svg?v=2" width="88" height="68" alt="CourtVision" />
+        <source media="(prefers-reduced-motion: reduce) and (max-width: 374px)" srcset="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/projects/still/courtvision.svg" width="36" height="131" />
+        <source media="(prefers-reduced-motion: reduce) and (max-width: 550px), (prefers-reduced-motion: reduce) and (min-width: 768px) and (max-width: 839px)" srcset="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/projects/still/courtvision.svg" width="40" height="90" />
+        <source media="(prefers-reduced-motion: reduce)" srcset="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/projects/still/courtvision.svg" width="88" height="68" />
+        <source media="(max-width: 374px)" srcset="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/projects/courtvision.svg?v=2" width="36" height="131" />
+        <source media="(max-width: 550px), (min-width: 768px) and (max-width: 839px)" srcset="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/projects/courtvision.svg?v=2" width="40" height="90" />
+        <img align="left" src="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/projects/courtvision.svg?v=2" width="88" height="68" alt="CourtVision" />
       </picture></a>
       <strong>CourtVision</strong> &nbsp;<a href="https://courtvision.jonzhang.dev/">Live&nbsp;↗</a>&nbsp;·&nbsp;<a href="https://github.com/jonxsong/CourtVision">Source&nbsp;↗</a><br />
       Compare NBA players with live stats and shot charts.<br />
@@ -171,12 +173,12 @@ When I’m winding down, I like reading manga, manhwa, or watching anime—my fa
   <tr>
     <td width="960">
       <a href="https://relay.jonzhang.dev/"><picture>
-        <source media="(prefers-reduced-motion: reduce) and (max-width: 374px)" srcset="./assets/projects/relay.svg?v=2#still" width="36" height="131" />
-        <source media="(prefers-reduced-motion: reduce) and (max-width: 550px), (prefers-reduced-motion: reduce) and (min-width: 768px) and (max-width: 839px)" srcset="./assets/projects/relay.svg?v=2#still" width="40" height="90" />
-        <source media="(prefers-reduced-motion: reduce)" srcset="./assets/projects/relay.svg?v=2#still" width="88" height="68" />
-        <source media="(max-width: 374px)" srcset="./assets/projects/relay.svg?v=2" width="36" height="131" />
-        <source media="(max-width: 550px), (min-width: 768px) and (max-width: 839px)" srcset="./assets/projects/relay.svg?v=2" width="40" height="90" />
-        <img align="left" src="./assets/projects/relay.svg?v=2" width="88" height="68" alt="Relay" />
+        <source media="(prefers-reduced-motion: reduce) and (max-width: 374px)" srcset="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/projects/still/relay.svg" width="36" height="131" />
+        <source media="(prefers-reduced-motion: reduce) and (max-width: 550px), (prefers-reduced-motion: reduce) and (min-width: 768px) and (max-width: 839px)" srcset="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/projects/still/relay.svg" width="40" height="90" />
+        <source media="(prefers-reduced-motion: reduce)" srcset="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/projects/still/relay.svg" width="88" height="68" />
+        <source media="(max-width: 374px)" srcset="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/projects/relay.svg?v=2" width="36" height="131" />
+        <source media="(max-width: 550px), (min-width: 768px) and (max-width: 839px)" srcset="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/projects/relay.svg?v=2" width="40" height="90" />
+        <img align="left" src="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/projects/relay.svg?v=2" width="88" height="68" alt="Relay" />
       </picture></a>
       <strong>Relay</strong> &nbsp;<a href="https://relay.jonzhang.dev/">Live&nbsp;↗</a>&nbsp;·&nbsp;<a href="https://github.com/jonxsong/Relay">Source&nbsp;↗</a><br />
       Run AI workflows that resume after a worker crashes.<br />
@@ -186,12 +188,12 @@ When I’m winding down, I like reading manga, manhwa, or watching anime—my fa
   <tr>
     <td width="960">
       <a href="https://affinity.jonzhang.dev/"><picture>
-        <source media="(prefers-reduced-motion: reduce) and (max-width: 374px)" srcset="./assets/projects/affinity.svg?v=2#still" width="36" height="131" />
-        <source media="(prefers-reduced-motion: reduce) and (max-width: 550px), (prefers-reduced-motion: reduce) and (min-width: 768px) and (max-width: 839px)" srcset="./assets/projects/affinity.svg?v=2#still" width="40" height="90" />
-        <source media="(prefers-reduced-motion: reduce)" srcset="./assets/projects/affinity.svg?v=2#still" width="88" height="68" />
-        <source media="(max-width: 374px)" srcset="./assets/projects/affinity.svg?v=2" width="36" height="131" />
-        <source media="(max-width: 550px), (min-width: 768px) and (max-width: 839px)" srcset="./assets/projects/affinity.svg?v=2" width="40" height="90" />
-        <img align="left" src="./assets/projects/affinity.svg?v=2" width="88" height="68" alt="Affinity" />
+        <source media="(prefers-reduced-motion: reduce) and (max-width: 374px)" srcset="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/projects/still/affinity.svg" width="36" height="131" />
+        <source media="(prefers-reduced-motion: reduce) and (max-width: 550px), (prefers-reduced-motion: reduce) and (min-width: 768px) and (max-width: 839px)" srcset="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/projects/still/affinity.svg" width="40" height="90" />
+        <source media="(prefers-reduced-motion: reduce)" srcset="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/projects/still/affinity.svg" width="88" height="68" />
+        <source media="(max-width: 374px)" srcset="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/projects/affinity.svg?v=2" width="36" height="131" />
+        <source media="(max-width: 550px), (min-width: 768px) and (max-width: 839px)" srcset="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/projects/affinity.svg?v=2" width="40" height="90" />
+        <img align="left" src="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/projects/affinity.svg?v=2" width="88" height="68" alt="Affinity" />
       </picture></a>
       <strong>Affinity</strong> &nbsp;<a href="https://affinity.jonzhang.dev/">Live&nbsp;↗</a>&nbsp;·&nbsp;<a href="https://github.com/jonxsong/Affinity">Source&nbsp;↗</a><br />
       Train recommendation models and explain each result.<br />
@@ -201,12 +203,12 @@ When I’m winding down, I like reading manga, manhwa, or watching anime—my fa
   <tr>
     <td width="960">
       <a href="https://datacurrent.jonzhang.dev/"><picture>
-        <source media="(prefers-reduced-motion: reduce) and (max-width: 374px)" srcset="./assets/projects/datacurrent.svg?v=2#still" width="36" height="131" />
-        <source media="(prefers-reduced-motion: reduce) and (max-width: 550px), (prefers-reduced-motion: reduce) and (min-width: 768px) and (max-width: 839px)" srcset="./assets/projects/datacurrent.svg?v=2#still" width="40" height="90" />
-        <source media="(prefers-reduced-motion: reduce)" srcset="./assets/projects/datacurrent.svg?v=2#still" width="88" height="68" />
-        <source media="(max-width: 374px)" srcset="./assets/projects/datacurrent.svg?v=2" width="36" height="131" />
-        <source media="(max-width: 550px), (min-width: 768px) and (max-width: 839px)" srcset="./assets/projects/datacurrent.svg?v=2" width="40" height="90" />
-        <img align="left" src="./assets/projects/datacurrent.svg?v=2" width="88" height="68" alt="DataCurrent" />
+        <source media="(prefers-reduced-motion: reduce) and (max-width: 374px)" srcset="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/projects/still/datacurrent.svg" width="36" height="131" />
+        <source media="(prefers-reduced-motion: reduce) and (max-width: 550px), (prefers-reduced-motion: reduce) and (min-width: 768px) and (max-width: 839px)" srcset="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/projects/still/datacurrent.svg" width="40" height="90" />
+        <source media="(prefers-reduced-motion: reduce)" srcset="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/projects/still/datacurrent.svg" width="88" height="68" />
+        <source media="(max-width: 374px)" srcset="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/projects/datacurrent.svg?v=2" width="36" height="131" />
+        <source media="(max-width: 550px), (min-width: 768px) and (max-width: 839px)" srcset="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/projects/datacurrent.svg?v=2" width="40" height="90" />
+        <img align="left" src="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/projects/datacurrent.svg?v=2" width="88" height="68" alt="DataCurrent" />
       </picture></a>
       <strong>DataCurrent</strong> &nbsp;<a href="https://datacurrent.jonzhang.dev/">Live&nbsp;↗</a>&nbsp;·&nbsp;<a href="https://github.com/jonxsong/DataCurrent">Source&nbsp;↗</a><br />
       Trace slow queries to their cause and test fixes in isolation.<br />
@@ -216,12 +218,12 @@ When I’m winding down, I like reading manga, manhwa, or watching anime—my fa
   <tr>
     <td width="960">
       <a href="https://axion.jonzhang.dev/"><picture>
-        <source media="(prefers-reduced-motion: reduce) and (max-width: 374px)" srcset="./assets/projects/axion.svg?v=2#still" width="36" height="131" />
-        <source media="(prefers-reduced-motion: reduce) and (max-width: 550px), (prefers-reduced-motion: reduce) and (min-width: 768px) and (max-width: 839px)" srcset="./assets/projects/axion.svg?v=2#still" width="40" height="90" />
-        <source media="(prefers-reduced-motion: reduce)" srcset="./assets/projects/axion.svg?v=2#still" width="88" height="68" />
-        <source media="(max-width: 374px)" srcset="./assets/projects/axion.svg?v=2" width="36" height="131" />
-        <source media="(max-width: 550px), (min-width: 768px) and (max-width: 839px)" srcset="./assets/projects/axion.svg?v=2" width="40" height="90" />
-        <img align="left" src="./assets/projects/axion.svg?v=2" width="88" height="68" alt="Axion" />
+        <source media="(prefers-reduced-motion: reduce) and (max-width: 374px)" srcset="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/projects/still/axion.svg" width="36" height="131" />
+        <source media="(prefers-reduced-motion: reduce) and (max-width: 550px), (prefers-reduced-motion: reduce) and (min-width: 768px) and (max-width: 839px)" srcset="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/projects/still/axion.svg" width="40" height="90" />
+        <source media="(prefers-reduced-motion: reduce)" srcset="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/projects/still/axion.svg" width="88" height="68" />
+        <source media="(max-width: 374px)" srcset="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/projects/axion.svg?v=2" width="36" height="131" />
+        <source media="(max-width: 550px), (min-width: 768px) and (max-width: 839px)" srcset="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/projects/axion.svg?v=2" width="40" height="90" />
+        <img align="left" src="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/projects/axion.svg?v=2" width="88" height="68" alt="Axion" />
       </picture></a>
       <strong>Axion</strong> &nbsp;<a href="https://axion.jonzhang.dev/">Live&nbsp;↗</a>&nbsp;·&nbsp;<a href="https://github.com/jonxsong/Axion">Source&nbsp;↗</a><br />
       Search vectors with a Rust engine over REST or gRPC.<br />
@@ -231,12 +233,12 @@ When I’m winding down, I like reading manga, manhwa, or watching anime—my fa
   <tr>
     <td width="960">
       <a href="https://frasi-jazz-studio.perkyaisle4.chatgpt.site/"><picture>
-        <source media="(prefers-reduced-motion: reduce) and (max-width: 374px)" srcset="./assets/projects/frasi.svg?motion=reduce#still" width="36" height="131" />
-        <source media="(prefers-reduced-motion: reduce) and (max-width: 550px), (prefers-reduced-motion: reduce) and (min-width: 768px) and (max-width: 839px)" srcset="./assets/projects/frasi.svg?motion=reduce#still" width="40" height="90" />
-        <source media="(prefers-reduced-motion: reduce)" srcset="./assets/projects/frasi.svg?motion=reduce#still" width="88" height="68" />
-        <source media="(max-width: 374px)" srcset="./assets/projects/frasi.svg" width="36" height="131" />
-        <source media="(max-width: 550px), (min-width: 768px) and (max-width: 839px)" srcset="./assets/projects/frasi.svg" width="40" height="90" />
-        <img align="left" src="./assets/projects/frasi.svg" width="88" height="68" alt="Frasi" />
+        <source media="(prefers-reduced-motion: reduce) and (max-width: 374px)" srcset="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/projects/still/frasi.svg" width="36" height="131" />
+        <source media="(prefers-reduced-motion: reduce) and (max-width: 550px), (prefers-reduced-motion: reduce) and (min-width: 768px) and (max-width: 839px)" srcset="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/projects/still/frasi.svg" width="40" height="90" />
+        <source media="(prefers-reduced-motion: reduce)" srcset="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/projects/still/frasi.svg" width="88" height="68" />
+        <source media="(max-width: 374px)" srcset="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/projects/frasi.svg" width="36" height="131" />
+        <source media="(max-width: 550px), (min-width: 768px) and (max-width: 839px)" srcset="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/projects/frasi.svg" width="40" height="90" />
+        <img align="left" src="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/projects/frasi.svg" width="88" height="68" alt="Frasi" />
       </picture></a>
       <strong>Frasi</strong> &nbsp;<a href="https://frasi-jazz-studio.perkyaisle4.chatgpt.site/">Live&nbsp;↗</a>&nbsp;·&nbsp;<a href="https://github.com/jonxsong/Frasi">Source&nbsp;↗</a><br />
       Turn jazz solos into sheet music and loop tricky phrases.<br />
@@ -250,11 +252,11 @@ When I’m winding down, I like reading manga, manhwa, or watching anime—my fa
 ## `04 / EXPERIENCE`
 
 <picture>
-  <source media="(max-width: 359px)" srcset="./assets/experience.svg?v=2" width="100%" height="936" />
-  <source media="(max-width: 459px)" srcset="./assets/experience.svg?v=2" width="100%" height="850" />
-  <source media="(max-width: 559px), (min-width: 768px) and (max-width: 849px)" srcset="./assets/experience.svg?v=2" width="100%" height="790" />
-  <source media="(max-width: 719px), (min-width: 768px) and (max-width: 1079px)" srcset="./assets/experience.svg?v=2" width="100%" height="636" />
-  <img src="./assets/experience.svg?v=2" width="100%" height="578" alt="
+  <source media="(max-width: 359px)" srcset="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/experience.svg?v=2" width="100%" height="936" />
+  <source media="(max-width: 459px)" srcset="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/experience.svg?v=2" width="100%" height="850" />
+  <source media="(max-width: 559px), (min-width: 768px) and (max-width: 849px)" srcset="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/experience.svg?v=2" width="100%" height="790" />
+  <source media="(max-width: 719px), (min-width: 768px) and (max-width: 1079px)" srcset="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/experience.svg?v=2" width="100%" height="636" />
+  <img src="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/experience.svg?v=2" width="100%" height="578" alt="
     2026 — now. GenAI Engineer · Amdocs. Production-ready AI applications at the intersection of models, data, and scalable software.
     2023 — 2026. AI Software Engineer / Data Engineer · EIS Group. Multi-agent investigation, enterprise RAG, async AI workflows, retrieval systems, and governed analytics.
     2021 — 2022. Data Scientist · Pandio. Machine-learning deployment and product / operational analytics.
@@ -269,7 +271,7 @@ When I’m winding down, I like reading manga, manhwa, or watching anime—my fa
 
 <div align="center">
 
-<picture><img width="600" src="./assets/live-signal/contribution-stats.svg" alt="Jon's year-to-date GitHub contributions, current streak, and longest streak" /></picture>
+<picture><img width="600" src="https://raw.githubusercontent.com/jonxsong/jonxsong/main/assets/live-signal/contribution-stats.svg" alt="Jon's year-to-date GitHub contributions, current streak, and longest streak" /></picture>
 
 </div>
 
