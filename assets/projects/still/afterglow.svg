@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="still" width="88" height="68" viewBox="0 0 88 68" preserveAspectRatio="xMidYMin meet" role="img" aria-labelledby="title desc">
+  <title id="title">Afterglow</title>
+  <desc id="desc">The sun sinks behind the mountains as its reflection ripples on the water.</desc>
+  <defs>
+    <clipPath id="frame"><rect width="88" height="68" rx="6"/></clipPath>
+    <linearGradient id="bg" x2="1" y2=".5">
+      <stop stop-color="#492046"/><stop offset="1" stop-color="#f48b58"/>
+    </linearGradient>
+    <radialGradient id="light">
+      <stop stop-color="#fff3ae"/><stop offset=".4" stop-color="#ffb856" stop-opacity=".76"/><stop offset="1" stop-color="#ffad48" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="water" x2="0" y2="1">
+      <stop stop-color="#74355c"/><stop offset="1" stop-color="#392345"/>
+    </linearGradient>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="88" height="68" fill="url(#bg)"/>
+    <g class="sun">
+      <circle cx="55" cy="32" r="48" fill="url(#light)"/>
+      <circle cx="55" cy="32" r="23" fill="#ffce75" opacity=".27"/>
+      <circle cx="55" cy="32" r="15" fill="#ffefb3"/>
+    </g>
+    <path d="M-3 20H23M10 16H33M72 10H90" stroke="#ffd6a9" stroke-width="1.6" stroke-linecap="round" opacity=".5"/>
+    <path d="M0 41 18 36 36 41 46 39 64 42 88 31V68H0Z" fill="#b34d65"/>
+    <path d="M0 38 12 42 26 40 50 46 73 41 88 35V68H0Z" fill="#642b59"/>
+    <path d="M0 46H88V68H0Z" fill="url(#water)"/>
+    <path class="glints" d="M30 47H78M39 50H71M46 53H62M50 56H57M51 60H59" stroke="#ffc071" fill="none" stroke-width="1.6" stroke-linecap="round"/>
+  </g>
+</svg>

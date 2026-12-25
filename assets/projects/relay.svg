@@ -10,7 +10,7 @@
     <path id="lower" d="M-8 34H14C29 34 23 55 39 55H50C66 55 59 34 75 34H96" pathLength="100"/>
   </defs>
   <style>
-    .packet { stroke-dasharray:14 86; animation: route 4.2s linear infinite }
+    .packet { animation: route 4.2s linear infinite }
     .check { animation: complete 4.2s ease-in-out infinite }
     @keyframes route { from { stroke-dashoffset:14 } to { stroke-dashoffset:-86 } }
     @keyframes complete { 0%, 40%, 100% { opacity:.4 } 50%, 89% { opacity:1 } }
@@ -21,7 +21,7 @@
     <rect width="88" height="68" fill="url(#bg)"/>
     <g fill="none" stroke-linecap="round">
       <g stroke="#7594d8" stroke-width="1.8"><use href="#upper"/><use href="#lower"/></g>
-      <g class="packet" stroke="#8effe8" stroke-width="3"><use href="#upper"/><use href="#lower"/></g>
+      <g class="packet" stroke="#8effe8" stroke-width="3" stroke-dasharray="14 86"><use href="#upper"/><use href="#lower"/></g>
     </g>
     <g stroke="#8cb9ff" stroke-width="1.6" fill="#16294d">
       <rect x="6" y="26" width="16" height="16" rx="4"/>

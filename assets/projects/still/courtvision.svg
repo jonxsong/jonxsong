@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="still" width="88" height="68" viewBox="0 0 88 68" preserveAspectRatio="xMidYMin meet" role="img" aria-labelledby="title desc">
+  <title id="title">CourtVision</title>
+  <desc id="desc">A basketball follows the dotted shot arc to the rim.</desc>
+  <defs>
+    <clipPath id="frame"><rect width="88" height="68" rx="6"/></clipPath>
+    <linearGradient id="bg" x2="1" y2=".5">
+      <stop stop-color="#421e25"/><stop offset="1" stop-color="#c04e24"/>
+    </linearGradient>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="88" height="68" fill="url(#bg)"/>
+    <g stroke="#ffce95" fill="none" stroke-width="1.2">
+      <path d="M6 0V68M82 0V68M82 18H47V52H82M82 3H68C23 3 23 65 68 65H82M6 24A10 10 0 0 1 6 44" opacity=".62"/>
+      <circle cx="47" cy="35" r="11" opacity=".66"/>
+      <path d="M75 25V45M75 35H73" stroke-width="2"/>
+      <circle cx="68" cy="35" r="5" stroke="#ffdfb6" stroke-width="1.8"/>
+      <circle class="rim" cx="68" cy="35" r="6" opacity="0"/>
+      <path d="M16 46Q44 -9 68 35" stroke="#ffecbc" stroke-width="1.6" stroke-dasharray="2 4" stroke-linecap="round"/>
+    </g>
+    <g class="shot" transform="translate(16 0)">
+      <g class="ball" transform="translate(0 46)">
+        <circle r="10" fill="#ff9641" stroke="#ffce82" stroke-width="1.5"/>
+        <path class="seams" d="M-10 0H10M0 -10V10M-7 -7Q1 0 -7 7M7 -7Q-1 0 7 7" fill="none" stroke="#7d301e" stroke-width="1.35"/>
+      </g>
+    </g>
+  </g>
+</svg>

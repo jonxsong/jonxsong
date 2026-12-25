@@ -10,7 +10,7 @@
   <style>
     .heart { animation: beat 3.3s ease-in-out infinite; transform-origin:44px 32px }
     .halo { animation: radiate 3.3s ease-out infinite; transform-origin:44px 32px }
-    .links { animation: connect 3.3s ease-in-out infinite; stroke-dasharray:9 35 }
+    .links { animation: connect 3.3s ease-in-out infinite }
     @keyframes beat { 0%, 42%, 66%, 100% { transform:scale(1) } 54% { transform:scale(1.25) } 74% { transform:scale(1.12) } }
     @keyframes radiate {
       0%, 42% { opacity:0; transform:scale(.75) }
@@ -26,7 +26,7 @@
     <g fill="none" stroke="#e6c1ff" stroke-width="1.4">
       <path opacity=".55" d="M-2 10 14 40 28 7 73 14 78 49 42 61 14 40-4 56M42 61 28 7M73 14 95 6M78 49 95 26"/>
       <path d="M14 40 44 32 73 14M28 7 44 32 78 49M42 61 44 32"/>
-      <path class="links" d="M14 40 44 32M28 7 44 32M73 14 44 32M78 49 44 32M42 61 44 32" stroke="#fff1fd" stroke-width="3"/>
+      <path class="links" d="M14 40 44 32M28 7 44 32M73 14 44 32M78 49 44 32M42 61 44 32" stroke="#fff1fd" stroke-width="3" stroke-dasharray="9 35"/>
     </g>
     <g fill="#ffb5db">
       <circle cx="14" cy="40" r="5"/><circle cx="73" cy="14" r="4"/><circle cx="78" cy="49" r="5.5"/>
