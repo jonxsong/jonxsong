@@ -271,7 +271,9 @@ When I’m winding down, I like reading manga, manhwa, or watching anime—my fa
 
 <div align="center">
 
-<picture><img width="600" src="https://raw.githubusercontent.com/jonxsong/jonxsong/main/assets/live-signal/contribution-stats.svg" alt="Jon's year-to-date GitHub contributions, current streak, and longest streak" /></picture>
+<!-- live-signal:start -->
+<picture><img width="600" src="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/live-signal/contribution-stats-71b6c490c489fb7f.svg" alt="799 contributions since January 1, 2026. Current streak: 26 days. Longest streak: 26 days." /></picture>
+<!-- live-signal:end -->
 
 </div>
 
