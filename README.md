@@ -272,7 +272,7 @@ When I’m winding down, I like reading manga, manhwa, or watching anime—my fa
 <div align="center">
 
 <!-- live-signal:start -->
-<picture><img width="600" src="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/live-signal/contribution-stats-49d904d9e8a3ed99.svg" alt="802 contributions since January 1, 2026. Current streak: 28 days. Longest streak: 28 days." /></picture>
+<picture><img width="600" src="https://cdn.jsdelivr.net/gh/jonxsong/jonxsong@main/assets/live-signal/contribution-stats-69de0c47ea7ce413.svg" alt="819 contributions since January 1, 2026. Current streak: 30 days. Longest streak: 30 days." /></picture>
 <!-- live-signal:end -->
 
 </div>
